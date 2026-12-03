@@ -1,7 +1,11 @@
 # Johann Bourcier — academic website
 
-Static academic homepage, deployed through the existing GitHub Pages configuration. Open `index.html` via a local HTTP server (`python3 -m http.server 8000`).
+Eight static pages, responsive layout, canonical URLs and sitemap. Preview locally with `python3 -m http.server 8000` from the repository root. Run `python3 -m unittest discover -s tests` for site checks.
 
-The existing `app-ads.txt` is required for Baskwave Studio and must remain unchanged. The studio lives in a separate repository at `/baskwave.studio/`.
+## Bibliography
 
-V1 is intentionally a single page with anchor navigation. Future work: verify profile links, add selected publications, projects, portrait and supervision details, then automate bibliography updates.
+Run `python scripts/refresh_bibliography.py` to retrieve HAL and ORCID records and update the static publications page. The scheduled workflow runs on the default branch after publication. Both upstream services must succeed before the snapshot is replaced. Selected publications and doctoral records have initial JSON inventories.
+
+## Deployment safeguards
+
+Preserve app-ads.txt byte-for-byte and the /baskwave.studio/ project URL. Review CONTENT_REVIEW.md before merging. The LIUPPA logo currently uses the official URL supplied by the site owner; migrate to a local asset when binary upload is available.
