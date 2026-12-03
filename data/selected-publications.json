@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
+    "venue": "The Web Conference (WWW)",
+    "year": "2026",
+    "doi": null
+  },
+  {
+    "title": "Gotta Catch 'em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain",
+    "venue": "ACM Transactions on the Web",
+    "year": "2026",
+    "doi": null
+  },
+  {
+    "title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models",
+    "venue": "Hydrology and Earth System Sciences",
+    "year": "2026",
+    "doi": "https://doi.org/10.5194/hess-30-5571-2026"
+  },
+  {
+    "title": "When Scientific Software Meets Software Engineering",
+    "venue": "IEEE Computer",
+    "year": "2021",
+    "doi": null
+  },
+  {
+    "title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing",
+    "venue": "IEEE GLOBECOM",
+    "year": "2021",
+    "doi": null
+  },
+  {
+    "title": "Detection and Analysis of Behavioral T-Patterns in Debugging Activities",
+    "venue": "Mining Software Repositories",
+    "year": "2018",
+    "doi": null
+  },
+  {
+    "title": "Scapegoat: Spotting Abnormal Resource Usage in Component-Based Reconfigurable Software Systems",
+    "venue": "Journal of Systems and Software",
+    "year": "2016",
+    "doi": null
+  },
+  {
+    "title": "Multitier Diversification in Web-Based Software Applications",
+    "venue": "IEEE Software",
+    "year": "2015",
+    "doi": null
+  },
+  {
+    "title": "A Prediction-Driven Adaptation Approach for Self-Adaptive Sensor Networks",
+    "venue": "SEAMS",
+    "year": "2014",
+    "doi": null
+  },
+  {
+    "title": "Surrogate-Assisted Optimisation of Composite Applications in Mobile Ad Hoc Networks",
+    "venue": "GECCO",
+    "year": "2014",
+    "doi": null
+  }
+]
