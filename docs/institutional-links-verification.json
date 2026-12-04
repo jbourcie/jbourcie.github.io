@@ -1,0 +1,117 @@
+[
+  {
+    "url": "https://www.univ-pau.fr/",
+    "status": 200,
+    "final_url": "https://www.univ-pau.fr/fr/index.html"
+  },
+  {
+    "url": "https://liuppa.univ-pau.fr/",
+    "status": 200,
+    "final_url": "https://liuppa.univ-pau.fr/fr/index.html"
+  },
+  {
+    "url": "https://isa.univ-pau.fr/",
+    "status": 200,
+    "final_url": "https://isa.univ-pau.fr/fr/index.html"
+  },
+  {
+    "url": "https://isanum.univ-pau.fr/",
+    "status": 200,
+    "final_url": "https://isanum.univ-pau.fr/fr/accueil.html"
+  },
+  {
+    "url": "https://orcid.org/0000-0003-2947-9150",
+    "status": 200,
+    "final_url": "https://orcid.org/0000-0003-2947-9150"
+  },
+  {
+    "url": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/person",
+    "status": 200,
+    "final_url": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/person",
+    "name": {
+      "created-date": {
+        "value": 1540411650406
+      },
+      "last-modified-date": {
+        "value": 1540411650634
+      },
+      "given-names": {
+        "value": "Johann"
+      },
+      "family-name": {
+        "value": "Bourcier"
+      },
+      "credit-name": null,
+      "source": null,
+      "visibility": "public",
+      "path": "0000-0003-2947-9150"
+    },
+    "researcher_urls": {
+      "last-modified-date": null,
+      "researcher-url": [],
+      "path": "/0000-0003-2947-9150/researcher-urls"
+    }
+  },
+  {
+    "url": "https://api.hal.science/ref/author/?q=idHal_s:johann-bourcier&wt=json",
+    "status": 200,
+    "final_url": "https://api.hal.science/ref/author/?q=idHal_s:johann-bourcier&wt=json",
+    "records": {
+      "response": {
+        "numFound": 4,
+        "start": 0,
+        "numFoundExact": true,
+        "docs": [
+          {
+            "docid": "523109-927183",
+            "label_s": "Johann Bourcier"
+          },
+          {
+            "docid": "3587586-927183",
+            "label_s": "Johan Bourcier"
+          },
+          {
+            "docid": "1090255-927183",
+            "label_s": "J. Bourcier"
+          },
+          {
+            "docid": "3254731-927183",
+            "label_s": "J Bourcier"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://idref.fr/134339657",
+    "status": 200,
+    "final_url": "https://www.idref.fr/134339657"
+  },
+  {
+    "url": "https://viaf.org/viaf/200116322",
+    "status": 200,
+    "final_url": "https://viaf.org/en/viaf/200116322"
+  },
+  {
+    "url": "https://isni.org/isni/0000000357529426",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.idref.fr/134339657.rdf",
+    "status": 200,
+    "name": "Johann Bourcier",
+    "isni": "0000000357529426",
+    "sameAs": [
+      "https://data.hal.science/author/johann-bourcier#foaf:Person",
+      "https://orcid.org/0000-0003-2947-9150",
+      "http://isni.org/isni/0000000357529426",
+      "https://viaf.org/viaf/200116322"
+    ],
+    "targeted_correction": {
+      "source": "https://theses.fr/2025IMTA0468",
+      "person": "Hiba Awad",
+      "awarding_institution": "IMT Atlantique",
+      "year": 2025
+    }
+  }
+]

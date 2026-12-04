@@ -3,60 +3,208 @@
     "title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
     "venue": "The Web Conference (WWW)",
     "year": "2026",
-    "doi": null
+    "doi": "10.1145/3774904.3792414",
+    "authors": [
+      "Samuel Pélissier",
+      "Naif Mehanna",
+      "Sterenn Roux",
+      "Quentin Perez",
+      "Walter Rudametkin",
+      "Johann Bourcier",
+      "Pierre Laperdrix"
+    ],
+    "hal": "https://hal.science/hal-05479340v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1145%2F3774904.3792414",
+      "registered_title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising"
+    }
   },
   {
     "title": "Gotta Catch 'em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain",
     "venue": "ACM Transactions on the Web",
     "year": "2026",
-    "doi": null
+    "doi": "10.1145/3774944",
+    "authors": [
+      "Sterenn Roux",
+      "Samuel Pélissier",
+      "Johann Bourcier",
+      "Walter Rudametkin",
+      "Pierre Laperdrix",
+      "Naif Mehanna"
+    ],
+    "hal": "https://hal.science/hal-05577141v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1145%2F3774944",
+      "registered_title": "Gotta Catch ’em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain"
+    }
   },
   {
     "title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models",
     "venue": "Hydrology and Earth System Sciences",
     "year": "2026",
-    "doi": "https://doi.org/10.5194/hess-30-5571-2026"
+    "doi": "10.5194/hess-30-5571-2026",
+    "authors": [
+      "Alexandre Gauvain",
+      "Ronan Abhervé",
+      "Bastien Boivin",
+      "Alexandre Coche",
+      "Martin Le Mesnil",
+      "Tristan Babey",
+      "Enzo Maugan",
+      "Théa Touzeau",
+      "Imene Issolah",
+      "Clément Roques",
+      "Camille Bouchez",
+      "Jean Marçais",
+      "Sarah Leray",
+      "Etienne Marti",
+      "Etienne Bresciani",
+      "Ronny Figueroa",
+      "Mathias Pélissier",
+      "Simon Carlier",
+      "Luca Guillaumot",
+      "Rock S. Bagagnan",
+      "Camille Vautier",
+      "Laurent Longuevergne",
+      "June Sallou",
+      "Johan Bourcier",
+      "Benoit Combemale",
+      "Philip Brunner",
+      "Luc Aquilina",
+      "Jean-Raynald de Dreuzy"
+    ],
+    "hal": "https://hal.inrae.fr/hal-05568617v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.5194%2Fhess-30-5571-2026",
+      "registered_title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models"
+    }
   },
   {
     "title": "When Scientific Software Meets Software Engineering",
     "venue": "IEEE Computer",
     "year": "2021",
-    "doi": null
+    "doi": "10.1109/mc.2021.3102299",
+    "authors": [
+      "Dorian Leroy",
+      "June Sallou",
+      "Johann Bourcier",
+      "Benoit Combemale"
+    ],
+    "hal": "https://inria.hal.science/hal-03318348v2",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1109%2Fmc.2021.3102299",
+      "registered_title": "When Scientific Software Meets Software Engineering"
+    }
   },
   {
     "title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing",
     "venue": "IEEE GLOBECOM",
     "year": "2021",
-    "doi": null
+    "doi": "10.1109/globecom46510.2021.9685879",
+    "authors": [
+      "Alif Akbar Pranata",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Ludovic Noirie"
+    ],
+    "hal": "https://hal.science/hal-03379913v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1109%2Fglobecom46510.2021.9685879",
+      "registered_title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing"
+    }
   },
   {
     "title": "Detection and Analysis of Behavioral T-Patterns in Debugging Activities",
     "venue": "Mining Software Repositories",
     "year": "2018",
-    "doi": null
+    "doi": "10.1145/3196398.3196452",
+    "authors": [
+      "César Soto-Valero",
+      "Johann Bourcier",
+      "Benoit Baudry"
+    ],
+    "hal": "https://inria.hal.science/hal-01763369v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1145%2F3196398.3196452",
+      "registered_title": "Detection and analysis of behavioral T-patterns in debugging activities"
+    }
   },
   {
     "title": "Scapegoat: Spotting Abnormal Resource Usage in Component-Based Reconfigurable Software Systems",
     "venue": "Journal of Systems and Software",
     "year": "2016",
-    "doi": null
+    "doi": "10.1016/j.jss.2016.02.027",
+    "authors": [
+      "I. Gonzalez-Herrera",
+      "J. Bourcier",
+      "E. Daubert",
+      "W. Rudametkin",
+      "O. Barais",
+      "F. Fouquet",
+      "J.M. Jézéquel",
+      "B. Baudry"
+    ],
+    "hal": "https://inria.hal.science/hal-01354999v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1016%2Fj.jss.2016.02.027",
+      "registered_title": "ScapeGoat: Spotting abnormal resource usage in component-based reconfigurable software systems"
+    }
   },
   {
     "title": "Multitier Diversification in Web-Based Software Applications",
     "venue": "IEEE Software",
     "year": "2015",
-    "doi": null
+    "doi": "10.1109/ms.2014.150",
+    "authors": [
+      "Simon Allier",
+      "Olivier Barais",
+      "Benoit Baudry",
+      "Johann Bourcier",
+      "Erwan Daubert",
+      "Franck Fleurey",
+      "Martin Monperrus",
+      "Hui Song",
+      "Maxime Tricoire"
+    ],
+    "hal": "https://hal.science/hal-01089268v1",
+    "verification": {
+      "source": "https://api.crossref.org/works/10.1109%2Fms.2014.150",
+      "registered_title": "Multitier Diversification in Web-Based Software Applications"
+    }
   },
   {
     "title": "A Prediction-Driven Adaptation Approach for Self-Adaptive Sensor Networks",
     "venue": "SEAMS",
     "year": "2014",
-    "doi": null
+    "doi": "10.1145/2593929.2593941",
+    "authors": [
+      "Ivan Dario Paez Anaya",
+      "Viliam Simko",
+      "Johann Bourcier",
+      "Noël Plouzeau",
+      "Jean-Marc Jézéquel"
+    ],
+    "hal": "https://inria.hal.science/hal-00983046v1",
+    "verification": {
+      "source": "https://api.crossref.org/works?query.title=A+Prediction-Driven+Adaptation+Approach+for+Self-Adaptive+Sensor+Networks&rows=1",
+      "registered_title": "A prediction-driven adaptation approach for self-adaptive sensor networks"
+    }
   },
   {
     "title": "Surrogate-Assisted Optimisation of Composite Applications in Mobile Ad Hoc Networks",
     "venue": "GECCO",
     "year": "2014",
-    "doi": null
+    "doi": "10.1145/2576768.2598307",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter McBurney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ],
+    "hal": "https://inria.hal.science/hal-00983064v1",
+    "verification": {
+      "source": "https://api.crossref.org/works?query.title=Surrogate-Assisted+Optimisation+of+Composite+Applications+in+Mobile+Ad+Hoc+Networks&rows=1",
+      "registered_title": "Surrogate-assisted optimisation of composite applications in mobile ad hoc networks"
+    }
   }
 ]

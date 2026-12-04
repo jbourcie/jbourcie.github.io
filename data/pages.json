@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "",
+    "label": "Home",
+    "title": "Full Professor of Computer Science | Johann Bourcier",
+    "description": "Johann Bourcier, Full Professor of Computer Science at UPPA, LIUPPA researcher and Head of ISA NUM."
+  },
+  {
+    "slug": "research",
+    "label": "Research",
+    "title": "Research | Johann Bourcier",
+    "description": "Adaptive software systems, digital twins and sustainable software engineering."
+  },
+  {
+    "slug": "phd",
+    "label": "PhD Supervision",
+    "title": "PhD Supervision | Johann Bourcier",
+    "description": "Current and former doctoral researchers and international collaborations."
+  },
+  {
+    "slug": "publications",
+    "label": "Publications",
+    "title": "Publications | Johann Bourcier",
+    "description": "Selected scientific publications and bibliographic profiles."
+  },
+  {
+    "slug": "teaching",
+    "label": "Teaching",
+    "title": "Teaching & Engineering Education | Johann Bourcier",
+    "description": "Engineering education, DevOps, project-based learning and continuous curriculum evolution."
+  },
+  {
+    "slug": "leadership",
+    "label": "Leadership",
+    "title": "Academic Leadership | Johann Bourcier",
+    "description": "ISA NUM, accreditation, research leadership and institutional responsibilities."
+  },
+  {
+    "slug": "service",
+    "label": "Service & Outreach",
+    "title": "Academic Service & Outreach | Johann Bourcier",
+    "description": "Scientific reviewing, conferences, doctoral examination, recruitment and public engagement."
+  },
+  {
+    "slug": "about",
+    "label": "About & CV",
+    "title": "About & CV | Johann Bourcier",
+    "description": "Academic journey, personal interests and professional contact."
+  }
+]

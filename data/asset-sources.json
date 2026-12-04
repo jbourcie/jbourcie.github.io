@@ -1,0 +1,27 @@
+[
+  {
+    "file": "assets/images/johann-bourcier.jpg",
+    "source": "https://agroecologie-numerique-2025.journees.inrae.fr/var/agroecologie_numerique_2025/storage/images/_aliases/inra_colloque_personne_full/9/6/4/3/3469-2-fre-FR/f70a9ca3826a-johannbourcier.jpg",
+    "sha256": "4f9122bed80fdad163be6ddca22bcf2d6a94747c674ab177f0acf9d0f03367dd"
+  },
+  {
+    "file": "assets/images/uppa.png",
+    "source": "https://www.univ-pau.fr/skins/uppa_cms_2023-www/resources/img/logoUPPA-RepFr.png",
+    "sha256": "d33cdcb75b28608e60ede885674130a42a32a0486ea3dee5e46ee2994b08f67c"
+  },
+  {
+    "file": "assets/images/liuppa.jpg",
+    "source": "https://liuppa.univ-pau.fr/_resource/images/page-accueil/LIUPPA_85x387.jpg",
+    "sha256": "7281ef88a768f056cd03c91f802a7e081d1934d5409aaed2f1af68ebdc15d192"
+  },
+  {
+    "file": "assets/images/isa.png",
+    "source": "https://isa.univ-pau.fr/skins/uppa_cms_2023-isa/resources/img/logositeweb.png",
+    "sha256": "caf3bffd454a0684e835077a852df1eb13c90a909e00644fc71a176ba0e9e1cf"
+  },
+  {
+    "file": "assets/images/isa-num.png",
+    "source": "https://isa.univ-pau.fr/_resource/medias/ISA-NUM-FormationIngenieur-rect.png",
+    "sha256": "2ded276f709a036003c08176aff004dff47f4488f11213f758b6efe6ba51aa7f"
+  }
+]

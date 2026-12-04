@@ -1,0 +1,12 @@
+{
+  "name": "johann-bourcier-academic-site",
+  "private": true,
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "test:visual": "node scripts/test_visual.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.65.2"
+  }
+}

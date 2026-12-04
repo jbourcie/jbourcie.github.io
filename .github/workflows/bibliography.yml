@@ -5,6 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pull-requests: write
+concurrency:
+  group: bibliography-refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -13,14 +17,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/refresh_bibliography.py
-      - run: python -m unittest discover -s tests
-      - name: Commit refreshed bibliography
+      - name: Check for an existing bibliography proposal
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          count=$(gh pr list --state open --search 'in:title "Refresh HAL and ORCID bibliography"' --json number --jq length)
+          if [ "$count" -gt 0 ]; then
+            echo 'A bibliography PR is already awaiting review.'
+            echo 'BIBLIOGRAPHY_PENDING=true' >> "$GITHUB_ENV"
+          fi
+      - if: env.BIBLIOGRAPHY_PENDING != 'true'
+        run: python scripts/refresh_bibliography.py
+      - if: env.BIBLIOGRAPHY_PENDING != 'true'
+        run: python -m unittest discover -s tests
+      - name: Propose refreshed bibliography for human review
+        if: env.BIBLIOGRAPHY_PENDING != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html publications/index.html data/bibliography.json
+          if git diff --cached --quiet; then
+            echo 'Bibliography is unchanged.'
+            exit 0
+          fi
+          branch="automation/bibliography-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git checkout -b "$branch"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add publications/index.html data/bibliography.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh HAL and ORCID bibliography"
-            git push
-          fi
+          git commit -m "Refresh HAL and ORCID bibliography"
+          git push origin "$branch"
+          gh pr create --base "${{ github.event.repository.default_branch }}" --head "$branch" --title "Refresh HAL and ORCID bibliography" --body "Updates the verified snapshot from both public services and regenerates the static pages. Automated Python checks pass. Human review and merge are required; this workflow never merges or deploys."
