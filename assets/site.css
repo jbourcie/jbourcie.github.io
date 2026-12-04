@@ -39,7 +39,7 @@ h4 { font-size: 1rem; margin: 14px 0 10px; }
 .lead strong { font-weight: 600; }
 .signature { max-width: 610px; margin-block: 24px; font: italic 1.5rem/1.5 Georgia, serif; color: var(--accent); border-left: 3px solid var(--turquoise); padding-left: 20px; }
 .portrait { margin: 0; padding-bottom: 22px; }
-.portrait img { display: block; width: 244px; border-radius: 6px; box-shadow: 14px 14px 0 #dcebec; }
+.portrait img { display: block; width: 244px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 40%; border-radius: 6px; box-shadow: 14px 14px 0 #dcebec; }
 .portrait figcaption { font-size: .875rem; color: var(--muted); padding-top: 28px; }
 .hero-actions, .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-block: 20px 0; }
 .button { display: inline-block; background: var(--navy); color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 3px; }
@@ -79,6 +79,7 @@ li { padding-left: .25em; margin-bottom: 10px; }
 .affiliations { display: grid; grid-template-columns: 1.3fr 1fr 1.1fr .8fr; align-items: center; gap: 36px; padding-block: 34px; }
 .affiliations a { display: flex; justify-content: center; align-items: center; min-height: 70px; padding: 8px; }
 .affiliations img { display: block; max-height: 70px; width: auto; object-fit: contain; }
+.affiliations a:nth-child(3) img { width: 132px; max-height: 132px; }
 .affiliations a:last-child img { max-height: 88px; }
 .footer-bottom { max-width: none; padding: 26px max(40px, calc((100% - 1100px) / 2)); background: var(--navy); color: #fff; display: flex; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; font-size: .875rem; }
 .footer-bottom a { color: #fff; display: inline-block; margin-right: 20px; padding-block: 5px; }

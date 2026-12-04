@@ -4,7 +4,7 @@ The owner confirmed that the scientific, teaching and biographical editorial con
 
 ## Completed
 
-- Local original logos for UPPA, LIUPPA, ISA and ISA NUM, downloaded from official UPPA sites. Public portrait of Johann Bourcier from the INRAE Agroécologie et Numérique 2025 speaker profile. Source URLs and checksums: `data/asset-sources.json`. The available portrait is 244 × 244 pixels and is displayed at no more than its native width.
+- Original portrait (1134 × 2016) and ISA school logo supplied as local files, integrated byte-for-byte. UPPA, LIUPPA and ISA NUM logos downloaded from official UPPA sites. Source paths, URLs and checksums: `data/asset-sources.json`. The original files are preserved; the portrait framing is set with CSS.
 - Serif headings, navy and turquoise palette, personal home presentation, shared eight-page navigation, current-page markers and section anchors. English remains primary; the concise French biography remains on About.
 - Ten selected titles and DOI verified against Crossref, with author lists and source URLs recorded. The selected titles and venue labels remain as validated. HydroModPy's registered author spelling “Johan Bourcier” is retained in that citation rather than silently altered. The HAL authority record lists both Johan and Johann variants.
 - Live HAL and ORCID retrieval: 43 HAL records plus 44 ORCID groups, deduplicated to 52 works. Failures leave the previous snapshot and HTML untouched. Refreshes propose PRs for review rather than publishing automatically.

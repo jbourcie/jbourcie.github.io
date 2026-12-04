@@ -16,4 +16,4 @@ Home page previews: [desktop](previews/desktop-home.png), [tablet](previews/tabl
 
 The local `test-results/index.html` gallery contains all 24 full-page captures. The PR's Site checks workflow also uploads them as the `academic-site-visual-review` artifact, including the gallery and JSON report.
 
-Human review should confirm the portrait choice, logos and visual presentation. The available original portrait is 244 × 244 pixels. No unverified credentials, publication metrics, affiliations or thesis manuscripts have been added. One sourced correction replaces Nantes Université with IMT Atlantique for Hiba Awad's 2025 examination.
+Human review should confirm the portrait choice, logos and visual presentation. The supplied original portrait is 1134 × 2016 pixels and is preserved byte-for-byte. No unverified credentials, publication metrics, affiliations or thesis manuscripts have been added. One sourced correction replaces Nantes Université with IMT Atlantique for Hiba Awad's 2025 examination.

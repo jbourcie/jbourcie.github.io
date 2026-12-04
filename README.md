@@ -13,7 +13,7 @@ Structured sources:
 - `data/selected-publications.json`: curated publications, verified DOI, author lists and Crossref evidence.
 - `data/doctoral-research.json`: current, completed and previous doctoral research.
 - `data/bibliography.json`: the last successful HAL/ORCID snapshot.
-- `data/asset-sources.json`: original institutional image URLs and SHA-256 checksums.
+- `data/asset-sources.json`: original supplied image paths, official institutional URLs and SHA-256 checksums.
 
 With Python 3.10 or later:
 

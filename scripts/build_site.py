@@ -55,7 +55,7 @@ def render_site(bibliography=None):
     for name, file, url, width, height in [
         ('UPPA — Université de Pau et des Pays de l’Adour', 'uppa.png', 'https://www.univ-pau.fr/', 478, 122),
         ('LIUPPA — Laboratoire d’Informatique de l’UPPA', 'liuppa.jpg', 'https://liuppa.univ-pau.fr/', 387, 85),
-        ('ISA — Institut Supérieur Aquitain', 'isa.png', 'https://isa.univ-pau.fr/', 360, 68),
+        ('ISA — Institut Supérieur Aquitain', 'isa.png', 'https://isa.univ-pau.fr/', 1575, 1575),
         ('ISA NUM — Formation ingénieur en informatique', 'isa-num.png', 'https://isanum.univ-pau.fr/', 425, 225),
     ]:
         logos.append(f'<a href="{url}"><img src="/assets/images/{file}" alt="{esc(name)}" width="{width}" height="{height}" loading="lazy"></a>')

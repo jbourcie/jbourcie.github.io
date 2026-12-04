@@ -1,8 +1,9 @@
 [
   {
     "file": "assets/images/johann-bourcier.jpg",
-    "source": "https://agroecologie-numerique-2025.journees.inrae.fr/var/agroecologie_numerique_2025/storage/images/_aliases/inra_colloque_personne_full/9/6/4/3/3469-2-fre-FR/f70a9ca3826a-johannbourcier.jpg",
-    "sha256": "4f9122bed80fdad163be6ddca22bcf2d6a94747c674ab177f0acf9d0f03367dd"
+    "source": "assets/images/WhatsApp Image 2026-09-02 at 11.42.15 (2).jpeg",
+    "sha256": "750a5ddaf06137d8d7d9cadb1d3211287b8a9955e52139287b6fee1dea7fbbd4",
+    "provenance": "Owner-provided original portrait"
   },
   {
     "file": "assets/images/uppa.png",
@@ -16,8 +17,9 @@
   },
   {
     "file": "assets/images/isa.png",
-    "source": "https://isa.univ-pau.fr/skins/uppa_cms_2023-isa/resources/img/logositeweb.png",
-    "sha256": "caf3bffd454a0684e835077a852df1eb13c90a909e00644fc71a176ba0e9e1cf"
+    "source": "assets/images/ISA-EcoleDingenieurs-RVB.png",
+    "sha256": "eafff17d4922725ebc4514ae8b0cfbe13e0b89f3cbbd19e13fad088acb0bcc6f",
+    "provenance": "Owner-provided original institutional logo"
   },
   {
     "file": "assets/images/isa-num.png",
