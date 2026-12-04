@@ -1,0 +1,29 @@
+[
+  {
+    "file": "assets/images/johann-bourcier.jpg",
+    "source": "assets/images/WhatsApp Image 2026-09-02 at 11.42.15 (2).jpeg",
+    "sha256": "750a5ddaf06137d8d7d9cadb1d3211287b8a9955e52139287b6fee1dea7fbbd4",
+    "provenance": "Owner-provided original portrait"
+  },
+  {
+    "file": "assets/images/uppa.png",
+    "source": "https://www.univ-pau.fr/skins/uppa_cms_2023-www/resources/img/logoUPPA-RepFr.png",
+    "sha256": "d33cdcb75b28608e60ede885674130a42a32a0486ea3dee5e46ee2994b08f67c"
+  },
+  {
+    "file": "assets/images/liuppa.jpg",
+    "source": "https://liuppa.univ-pau.fr/_resource/images/page-accueil/LIUPPA_85x387.jpg",
+    "sha256": "7281ef88a768f056cd03c91f802a7e081d1934d5409aaed2f1af68ebdc15d192"
+  },
+  {
+    "file": "assets/images/isa.png",
+    "source": "assets/images/ISA-EcoleDingenieurs-RVB.png",
+    "sha256": "eafff17d4922725ebc4514ae8b0cfbe13e0b89f3cbbd19e13fad088acb0bcc6f",
+    "provenance": "Owner-provided original institutional logo"
+  },
+  {
+    "file": "assets/images/isa-num.png",
+    "source": "https://isa.univ-pau.fr/_resource/medias/ISA-NUM-FormationIngenieur-rect.png",
+    "sha256": "2ded276f709a036003c08176aff004dff47f4488f11213f758b6efe6ba51aa7f"
+  }
+]

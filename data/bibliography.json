@@ -1,0 +1,850 @@
+[
+  {
+    "title": "Gotta Catch ’em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain",
+    "authors": [
+      "Sterenn Roux",
+      "Samuel Pélissier",
+      "Johann Bourcier",
+      "Walter Rudametkin",
+      "Pierre Laperdrix",
+      "Naif Mehanna"
+    ],
+    "year": 2026,
+    "venue": "ACM Transactions on the Web",
+    "doi": "10.1145/3774944",
+    "hal": "https://hal.science/hal-05577141v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models",
+    "authors": [
+      "Alexandre Gauvain",
+      "Ronan Abhervé",
+      "Bastien Boivin",
+      "Alexandre Coche",
+      "Martin Le Mesnil",
+      "Tristan Babey",
+      "Enzo Maugan",
+      "Théa Touzeau",
+      "Imene Issolah",
+      "Clément Roques",
+      "Camille Bouchez",
+      "Jean Marçais",
+      "Sarah Leray",
+      "Etienne Marti",
+      "Etienne Bresciani",
+      "Ronny Figueroa",
+      "Mathias Pélissier",
+      "Simon Carlier",
+      "Luca Guillaumot",
+      "Rock Bagagnan",
+      "Camille Vautier",
+      "Laurent Longuevergne",
+      "June Sallou",
+      "Johan Bourcier",
+      "Benoit Combemale",
+      "Philip Brunner",
+      "Luc Aquilina",
+      "Jean-Raynald de Dreuzy"
+    ],
+    "year": 2026,
+    "venue": "Hydrology and Earth System Sciences",
+    "doi": "10.5194/hess-30-5571-2026",
+    "hal": "https://hal.inrae.fr/hal-05568617v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Toward User-Guided Optimization of Digital Twin Simulations: A First Performance Characterization of PhysiCell",
+    "authors": [
+      "Antonio Menchaca-Martínez",
+      "Johann Bourcier",
+      "María Villarroya-Gaudó"
+    ],
+    "year": 2026,
+    "venue": "SciLog 2026",
+    "doi": "",
+    "hal": "https://univ-pau.hal.science/hal-05801396v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Towards Energy-Efficient Digital Twins for Multi-Microgrid Systems",
+    "authors": [
+      "Pascaline Dagher",
+      "Leo Mendiboure",
+      "Johann Bourcier",
+      "Mikel Celaya-Echarri",
+      "François Fouquet"
+    ],
+    "year": 2026,
+    "venue": "Journées nationales du GDR SciLog 2026 - 1er Congrès des Sciences du Logiciel",
+    "doi": "10.1109/wowmom69805.2026.00056",
+    "hal": "https://hal.science/hal-05774663v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
+    "authors": [
+      "Samuel Pélissier",
+      "Naif Mehanna",
+      "Sterenn Roux",
+      "Quentin Perez",
+      "Walter Rudametkin",
+      "Johann Bourcier",
+      "Pierre Laperdrix"
+    ],
+    "year": 2026,
+    "venue": "WWW 2026 - ACM Web Conference",
+    "doi": "10.1145/3774904.3792414",
+    "hal": "https://hal.science/hal-05479340v1",
+    "source": "HAL"
+  },
+  {
+    "title": "HydroModPy: A Python toolbox for deploying catchment-scale shallow groundwater models",
+    "authors": [
+      "Alexandre Gauvain",
+      "Ronan Abhervé",
+      "Alexandre Coche",
+      "Martin Le Mesnil",
+      "Clément Roques",
+      "Camille Bouchez",
+      "Jean Marçais",
+      "Sarah Leray",
+      "Etienne Marti",
+      "Ronny Figueroa",
+      "Etienne Bresciani",
+      "Camille Vautier",
+      "Bastien Boivin",
+      "June Sallou",
+      "Johan Bourcier",
+      "Benoit Combemale",
+      "Philip Brunner",
+      "Laurent Longuevergne",
+      "Luc Aquilina",
+      "Jean-Raynald de Dreuzy"
+    ],
+    "year": 2025,
+    "venue": "",
+    "doi": "10.5194/egusphere-2024-3962",
+    "hal": "https://hal.science/hal-05116367v1",
+    "source": "HAL"
+  },
+  {
+    "title": "On the role of computer languages in scientific computing",
+    "authors": [
+      "Dorian Leroy",
+      "June Sallou",
+      "Johann Bourcier",
+      "Benoit Combemale"
+    ],
+    "year": 2022,
+    "venue": "Computing in Science and Engineering",
+    "doi": "10.1109/mcse.2022.3221672",
+    "hal": "https://inria.hal.science/hal-03799289v1",
+    "source": "HAL"
+  },
+  {
+    "title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing",
+    "authors": [
+      "Alif Akbar Pranata",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Ludovic Noirie"
+    ],
+    "year": 2021,
+    "venue": "GLOBCOM 2021 - IEEE Global Communications Conference",
+    "doi": "10.1109/globecom46510.2021.9685879",
+    "hal": "https://hal.science/hal-03379913v1",
+    "source": "HAL"
+  },
+  {
+    "title": "ICPE 2021 general chairs welcome",
+    "authors": [
+      "Bourcier, J.",
+      "Jiang, Z.M.J."
+    ],
+    "year": "2021",
+    "venue": "ICPE 2021 - Proceedings of the ACM/SPEC International Conference on Performance Engineering",
+    "doi": "",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126634"
+  },
+  {
+    "title": "When Scientific Software Meets Software Engineering",
+    "authors": [
+      "Dorian Leroy",
+      "June Sallou",
+      "Johann Bourcier",
+      "Benoit Combemale"
+    ],
+    "year": 2021,
+    "venue": "Computer",
+    "doi": "10.1109/mc.2021.3102299",
+    "hal": "https://inria.hal.science/hal-03318348v2",
+    "source": "HAL"
+  },
+  {
+    "title": "Loop Aggregation for Approximate Scientific Computing",
+    "authors": [
+      "June Sallou",
+      "Alexandre Gauvain",
+      "Johann Bourcier",
+      "Benoit Combemale",
+      "Jean-Raynald de Dreuzy"
+    ],
+    "year": 2020,
+    "venue": "ICCS 2020 - International Conference on Computational Science",
+    "doi": "10.1007/978-3-030-50417-5_11",
+    "hal": "https://hal.science/hal-02545875v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Misconfiguration Discovery with Principal Component Analysis for Cloud-Native Services",
+    "authors": [
+      "Alif Akbar Pranata",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Ludovic Noirie"
+    ],
+    "year": 2020,
+    "venue": "UCC 2020 - 13th IEEE/ACM International Conference on Utility and Cloud Computing",
+    "doi": "10.1109/ucc48980.2020.00045",
+    "hal": "https://hal.science/hal-03137874v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Comparison Matrices of Semantic RESTful APIs Technologies",
+    "authors": [
+      "Antoine Cheron",
+      "Johann Bourcier",
+      "Olivier Barais",
+      "Antoine Michel"
+    ],
+    "year": 2019,
+    "venue": "ICWE 2019 - 19th International Conference On Web Engineering",
+    "doi": "10.1007/978-3-030-19274-7_30",
+    "hal": "https://hal.science/hal-02114296v1",
+    "source": "HAL"
+  },
+  {
+    "title": "ECAS 2018 Foreword: 3rd Workshop on Engineering Collective Adaptive Systems",
+    "authors": [
+      "Cabri, G.",
+      "Dobson, S.",
+      "De Sanctis, M.",
+      "Bourcier, J.",
+      "Schiendorfer, A.",
+      "Dustdar, S.",
+      "Damiani, F.",
+      "Musolesi, M.",
+      "Wirsing, M.",
+      "Hillston, J.",
+      "Viroli, M.",
+      "Bortolussi, L.",
+      "Teuscher, C.",
+      "Massink, M.",
+      "Gallo, F.",
+      "Trubiani, C.",
+      "Spalazzese, R.",
+      "Iovino, L.",
+      "Pahl, C.",
+      "Klös, V.",
+      "Geihs, K.",
+      "Caporuscio, M.",
+      "Loreti, M.",
+      "Inverardi, P.",
+      "Lewis, P.",
+      "Markey, N.",
+      "Melgratti, H.",
+      "Bagnoli, F.",
+      "Clarke, S.",
+      "Di Marzo Serugendo, G.",
+      "Powers, S.",
+      "Mourshed, M.",
+      "Coore, D."
+    ],
+    "year": "2019",
+    "venue": "Proceedings - 2018 IEEE 3rd International Workshops on Foundations and Applications of Self* Systems, FAS*W 2018",
+    "doi": "10.1109/fas-w.2018.00009",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126667"
+  },
+  {
+    "title": "A Temporal Model for Interactive Diagnosis of Adaptive Systems",
+    "authors": [
+      "Ludovic Mouline",
+      "Amine Benelallam",
+      "François Fouquet",
+      "Johann Bourcier",
+      "Olivier Barais"
+    ],
+    "year": 2018,
+    "venue": "ICAC 2018 - IEEE International Conference on Autonomic Computing",
+    "doi": "10.1109/icac.2018.00029",
+    "hal": "https://inria.hal.science/hal-01862964v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Detection and Analysis of Behavioral T-patterns in Debugging Activities",
+    "authors": [
+      "César Soto-Valero",
+      "Johann Bourcier",
+      "Benoit Baudry"
+    ],
+    "year": 2018,
+    "venue": "MSR 2018 - Mining Software Repositories",
+    "doi": "10.1145/3196398.3196452",
+    "hal": "https://inria.hal.science/hal-01763369v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Enabling Temporal-Aware Contexts for Adaptative Distributed Systems Temporal Context Representation System updates",
+    "authors": [
+      "Ludovic Mouline",
+      "Amine Benelallam",
+      "Thomas Hartmann",
+      "François Fouquet",
+      "Johann Bourcier",
+      "Brice Morin",
+      "Olivier Barais"
+    ],
+    "year": 2018,
+    "venue": "SAC 2018 -  The 33rd ACM/SIGAPP Symposium On Applied Computing",
+    "doi": "10.1145/3167132.3167286",
+    "hal": "https://inria.hal.science/hal-01723451v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Raising Time Awareness in Model-Driven Engineering",
+    "authors": [
+      "Amine Benelallam",
+      "Thomas Hartmann",
+      "Ludovic Mouline",
+      "Francois Fouquet",
+      "Johann Bourcier",
+      "Olivier Barais",
+      "Yves Le Traon"
+    ],
+    "year": 2017,
+    "venue": "ACM/IEEE 20th International Conference on Model Driven Engineering Languages and Systems.",
+    "doi": "",
+    "hal": "https://hal.science/hal-01580554v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Raising Time Awareness in Model-Driven Engineering: Vision Paper",
+    "authors": [
+      "Benelallam, A.",
+      "Hartmann, T.",
+      "Mouline, L.",
+      "Fouquet, F.",
+      "Bourcier, J.",
+      "Barais, O.",
+      "Le Traon, Y."
+    ],
+    "year": "2017",
+    "venue": "Proceedings - ACM/IEEE 20th International Conference on Model Driven Engineering Languages and Systems, MODELS 2017",
+    "doi": "10.1109/models.2017.11",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126660"
+  },
+  {
+    "title": "Weaving Rules into Models@run.time for Embedded Smart Systems",
+    "authors": [
+      "Ludovic Mouline",
+      "Thomas Hartmann",
+      "François Fouquet",
+      "Yves Le Traon",
+      "Johann Bourcier",
+      "Olivier Barais"
+    ],
+    "year": 2017,
+    "venue": "Programming 2017 - Companion to the first International Conference on the Art, Science and Engineering of Programming",
+    "doi": "10.1145/3079368.3079394",
+    "hal": "https://inria.hal.science/hal-01609796v1",
+    "source": "HAL"
+  },
+  {
+    "title": "KevoreeJS: Enabling Dynamic Software Reconfigurations in the Browser",
+    "authors": [
+      "Maxime Tricoire",
+      "Olivier Barais",
+      "Manuel Leduc",
+      "Johann Bourcier",
+      "François Fouquet",
+      "Grégory Nain",
+      "Ludovic Mouline",
+      "Gerson Sunyé",
+      "Brice Morin"
+    ],
+    "year": 2016,
+    "venue": "WICSA and CompArch 2016",
+    "doi": "10.1109/cbse.2016.20",
+    "hal": "https://inria.hal.science/hal-01354997v1",
+    "source": "HAL"
+  },
+  {
+    "title": "ScapeGoat: Spotting abnormal resource usage in component-based reconfigurable software systems",
+    "authors": [
+      "Inti Gonzalez-Herrera",
+      "Johann Bourcier",
+      "Erwan Daubert",
+      "Walter Rudametkin",
+      "Olivier Barais",
+      "François Fouquet",
+      "Jean-Marc Jézéquel",
+      "Benoit Baudry"
+    ],
+    "year": 2016,
+    "venue": "Journal of Systems and Software",
+    "doi": "10.1016/j.jss.2016.02.027",
+    "hal": "https://inria.hal.science/hal-01354999v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Squirrel: Architecture Driven Resource Management",
+    "authors": [
+      "Inti Gonzalez-Herrera",
+      "Johann Bourcier",
+      "Walter Rudametkin",
+      "Olivier Barais",
+      "Francois Fouquet"
+    ],
+    "year": 2016,
+    "venue": "SAC - 31st Annual ACM Symposium on Applied Computing",
+    "doi": "10.1145/0000000.0000000",
+    "hal": "https://inria.hal.science/hal-01355000v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Towards microservices architecture to transcode videos in the large at low costs",
+    "authors": [
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Yérom-David Bromberg",
+      "Christophe Dion"
+    ],
+    "year": 2016,
+    "venue": "TEMU 2016 - International Conference on Telecommunications and Multimedia",
+    "doi": "10.1109/temu.2016.7551918",
+    "hal": "https://inria.hal.science/hal-01427277v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Multitier diversification in Web-based software applications",
+    "authors": [
+      "Simon Allier",
+      "Olivier Barais",
+      "Benoit Baudry",
+      "Johann Bourcier",
+      "Erwan Daubert",
+      "Franck Fleurey",
+      "Martin Monperrus",
+      "Hui Song",
+      "Maxime Tricoire"
+    ],
+    "year": 2015,
+    "venue": "IEEE Software",
+    "doi": "10.1109/ms.2014.150",
+    "hal": "https://hal.science/hal-01089268v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Polymer: A Model-Driven Approach for Simpler, Safer, and Evolutive Multi-Objective Optimization Development",
+    "authors": [
+      "Assaad Moawad",
+      "Thomas Hartmann",
+      "François Fouquet",
+      "Grégory Nain",
+      "Jacques Klein",
+      "Johann Bourcier"
+    ],
+    "year": 2015,
+    "venue": "International Conference on Model-Driven Engineering and Software Development",
+    "doi": "10.5220/0005243202860293",
+    "hal": "https://inria.hal.science/hal-01248160v1",
+    "source": "HAL"
+  },
+  {
+    "title": "A Prediction-Driven Adaptation Approach for Self-Adaptive Sensor Networks",
+    "authors": [
+      "Ivan Dario Paez Anaya",
+      "Viliam Simko",
+      "Johann Bourcier",
+      "Noël Plouzeau",
+      "Jean-Marc Jézéquel"
+    ],
+    "year": 2014,
+    "venue": "9th International Symposium on Software Engineering for Adaptive and Self-Managing Systems",
+    "doi": "10.1145/2593929.2593941",
+    "hal": "https://inria.hal.science/hal-00983046v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Designing and Evolving Distributed Architecture using Kevoree",
+    "authors": [
+      "François Fouquet",
+      "Grégory Nain",
+      "Erwan Daubert",
+      "Johann Bourcier",
+      "Olivier Barais",
+      "Noel Plouzeau",
+      "Brice Morin"
+    ],
+    "year": 2014,
+    "venue": "QoSA '14 Proceedings of the 10th international ACM Sigsoft conference on Quality of software architectures",
+    "doi": "10.1145/2602576.2611461",
+    "hal": "https://inria.hal.science/hal-01096941v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Designing resource-aware distriubted system based on system level containers",
+    "authors": [
+      "Inti Gonzalez-Herrera",
+      "Johann Bourcier",
+      "Olivier Barais",
+      "François Fouquet"
+    ],
+    "year": 2014,
+    "venue": "Middleware Conference",
+    "doi": "",
+    "hal": "https://inria.hal.science/hal-01090565v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Efficient Multi-Objective Optimisation of Service Compositions in Mobile Ad hoc Networks Using Lightweight Surrogate Models",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter Mcburney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ],
+    "year": 2014,
+    "venue": "Journal of Universal Computer Science",
+    "doi": "",
+    "hal": "https://inria.hal.science/hal-01090552v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Optimizing Multi-objective Evolutionary Algorithms to Enable Quality-Aware Software Provisioning",
+    "authors": [
+      "Donia El Kateb",
+      "François Fouquet",
+      "Johann Bourcier",
+      "Yves Le Traon"
+    ],
+    "year": 2014,
+    "venue": "The 14th International Conference on Quality Software",
+    "doi": "10.1109/qsic.2014.44",
+    "hal": "https://inria.hal.science/hal-01090246v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Scapegoat: an Adaptive monitoring framework for Component-based systems",
+    "authors": [
+      "Inti Gonzalez-Herrera",
+      "Johann Bourcier",
+      "Erwan Daubert",
+      "Walter Rudametkin",
+      "Olivier Barais",
+      "François Fouquet",
+      "Jean-Marc Jézéquel"
+    ],
+    "year": 2014,
+    "venue": "Working IEEE/IFIP Conference on Software Architecture",
+    "doi": "10.1109/wicsa.2014.49",
+    "hal": "https://inria.hal.science/hal-00983045v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Software Diversity: Challenges to handle the imposed, Opportunities to harness the chosen",
+    "authors": [
+      "Mathieu Acher",
+      "Olivier Barais",
+      "Benoit Baudry",
+      "Arnaud Blouin",
+      "Johann Bourcier",
+      "Benoit Combemale",
+      "Jean-Marc Jézéquel",
+      "Noël Plouzeau"
+    ],
+    "year": 2014,
+    "venue": "GDR GPL",
+    "doi": "",
+    "hal": "https://inria.hal.science/hal-00980126v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Surrogate-Assisted Optimisation of Composite Applications in Mobile Ad hoc Networks",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter Mcburney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ],
+    "year": 2014,
+    "venue": "GECCO - Genetic and Evolutionary Computation Conference",
+    "doi": "10.1145/2576768.2598307",
+    "hal": "https://inria.hal.science/hal-00983064v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Towards a Model@runtime Middleware for Cyber Physical Systems",
+    "authors": [
+      "Francisco Javier Acosta Padilla",
+      "Frédéric Weis",
+      "Johann Bourcier"
+    ],
+    "year": 2014,
+    "venue": "Proceedings of the 9th Workshop on Middleware for Next Generation Internet Computing",
+    "doi": "10.1145/2676733.2676741",
+    "hal": "https://inria.hal.science/hal-01090269v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Artificial Mutation inspired Hyper-heuristic for Runtime Usage of Multi-objective Algorithms",
+    "authors": [
+      "Donia El Kateb",
+      "François Fouquet",
+      "Johann Bourcier",
+      "Yves Le Traon"
+    ],
+    "year": 2013,
+    "venue": "",
+    "doi": "",
+    "hal": "https://hal.science/hal-00948329v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Exploring Optimal Service Compositions in Highly Heterogeneous and Dynamic Service-Based Systems",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter Mcburney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ],
+    "year": 2013,
+    "venue": "Search Based Software Engineering",
+    "doi": "10.1007/978-3-642-39742-4_30",
+    "hal": "https://inria.hal.science/hal-00859877v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Flexible QoS-Aware Service Composition in Highly Heterogeneous and Dynamic Service-Based Systems",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter Mcburney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ],
+    "year": 2013,
+    "venue": "WiMob - The 9th IEEE International Conference on Wireless and Mobile Computing, Networking and Communications - 2013",
+    "doi": "10.1109/wimob.2013.6673418",
+    "hal": "https://inria.hal.science/hal-00859891v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Dependability-Driven Runtime Management of Service Oriented Architectures",
+    "authors": [
+      "Haouas Hanen",
+      "Johann Bourcier"
+    ],
+    "year": 2012,
+    "venue": "PESOS - 4th International Workshop on Principles of Engineering Service-Oriented Systems - 2012",
+    "doi": "10.1109/pesos.2012.6225934",
+    "hal": "https://inria.hal.science/hal-00714357v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Dissemination of reconfiguration policies on mesh networks",
+    "authors": [
+      "François Fouquet",
+      "Erwan Daubert",
+      "Noël Plouzeau",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Jean-Marc Jézéquel"
+    ],
+    "year": 2012,
+    "venue": "12th International Conference on Distributed Applications and Interoperable Systems (DAIS)",
+    "doi": "10.1007/978-3-642-30823-9_2",
+    "hal": "https://inria.hal.science/hal-00688707v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Kevoree : une approche model@runtime pour les systèmes ubiquitaires",
+    "authors": [
+      "François Fouquet",
+      "Erwan Daubert",
+      "Noël Plouzeau",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Arnaud Blouin"
+    ],
+    "year": 2012,
+    "venue": "UbiMob2012",
+    "doi": "",
+    "hal": "https://inria.hal.science/hal-00714557v1",
+    "source": "HAL"
+  },
+  {
+    "title": "AutoHome: an Autonomic Management Framework for Pervasive Home Applications",
+    "authors": [
+      "Johann Bourcier",
+      "Ada Diaconescu",
+      "Philippe Lalanda",
+      "Mccann A. Julie"
+    ],
+    "year": 2011,
+    "venue": "ACM Transactions on Autonomous and Adaptive Systems",
+    "doi": "10.1145/1921641.1921649",
+    "hal": "https://inria.hal.science/inria-00554197v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Building and Deploying Self-Adaptable Home Applications",
+    "authors": [
+      "Jianqi Yu",
+      "Pierre Bourret",
+      "Philippe Lalanda",
+      "Johann Bourcier"
+    ],
+    "year": 2011,
+    "venue": "Pervasive Computing and Communications Design and Deployment: Technologies, Trends and Applications",
+    "doi": "10.4018/978-1-60960-611-4.ch003",
+    "hal": "https://hal.science/hal-00951189v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Autonomic flap damping mechanisms for utility based service selection",
+    "authors": [
+      "Bourcier, J.",
+      "McCann, J."
+    ],
+    "year": "2010",
+    "venue": "Proceedings of the 7th IEEE International Conference and Workshop on Engineering of Autonomic and Autonomous Systems, EASe 2010",
+    "doi": "10.1109/ease.2010.11",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126652"
+  },
+  {
+    "title": "Building smart home pervasive services",
+    "authors": [
+      "Philippe Lalanda",
+      "Johann Bourcier",
+      "Jonathan Bardin",
+      "Stéphanie Chollet"
+    ],
+    "year": 2010,
+    "venue": "",
+    "doi": "",
+    "hal": "https://hal.science/hal-00787948v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Developing User-Centric Applications with H-Omega",
+    "authors": [
+      "Clement Escoffier",
+      "Jonathan Bardin",
+      "Johann Bourcier",
+      "Philippe Lalanda"
+    ],
+    "year": 2009,
+    "venue": "Mobilware 2009 Workshops, Berlin, Germany, April 2009, Revised Selected Papers",
+    "doi": "10.1007/978-3-642-03569-2_13",
+    "hal": "https://hal.science/hal-00941792v1",
+    "source": "HAL"
+  },
+  {
+    "title": "Autonomic iPOJO: Towards self-managing middleware for ubiquitous systems",
+    "authors": [
+      "Diaconescu, A.",
+      "Bourcier, J.",
+      "Escoffier, C."
+    ],
+    "year": "2008",
+    "venue": "Proceedings - 4th IEEE International Conference on Wireless and Mobile Computing, Networking and Communication, WiMob 2008",
+    "doi": "10.1109/wimob.2008.89",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126657"
+  },
+  {
+    "title": "Towards a home application server",
+    "authors": [
+      "Escoffier, C.",
+      "Bourcier, J.",
+      "Lalanda, P.",
+      "Yu, J."
+    ],
+    "year": "2008",
+    "venue": "2008 5th IEEE Consumer Communications and Networking Conference, CCNC 2008",
+    "doi": "10.1109/ccnc08.2007.78",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126674"
+  },
+  {
+    "title": "A multi-protocol service-oriented platform for home control applications",
+    "authors": [
+      "Bottaro, A.",
+      "Bourcier, J.",
+      "Escoffier, C.",
+      "Donsez, D.",
+      "Lalanda, P."
+    ],
+    "year": "2007",
+    "venue": "2007 4th Annual IEEE Consumer Communications and Networking Conference, CCNC 2007",
+    "doi": "10.1109/ccnc.2007.239",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126670"
+  },
+  {
+    "title": "Context-aware service composition in a home control gateway",
+    "authors": [
+      "Bottaro, A.",
+      "Bourcier, J.",
+      "Escoffier, C.",
+      "Lalanda, P."
+    ],
+    "year": "2007",
+    "venue": "2007 IEEE International Conference on Pervasive Services, ICPS",
+    "doi": "10.1109/perser.2007.4283920",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126669"
+  },
+  {
+    "title": "A dynamic-SOA home control gateway",
+    "authors": [
+      "Bourcier, J.",
+      "Chazalet, A.",
+      "Desertot, M.",
+      "Escoffier, C.",
+      "Marin, C."
+    ],
+    "year": "2006",
+    "venue": "Proceedings - 2006 IEEE International Conference on Services Computing, SCC 2006",
+    "doi": "10.1109/scc.2006.5",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126659"
+  },
+  {
+    "title": "Towards autonomic residential gateways",
+    "authors": [
+      "Lalanda, P.",
+      "Bourcier, J."
+    ],
+    "year": "2006",
+    "venue": "Proceedings for ICPS:2006 International Conference on Pervasive Services",
+    "doi": "",
+    "hal": "",
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126637"
+  }
+]

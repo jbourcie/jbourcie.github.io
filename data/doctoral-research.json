@@ -1,0 +1,112 @@
+{
+  "current": [
+    {
+      "name": "Clément Combier",
+      "start": "Late 2024",
+      "topic": "Digital Twins for Meta-Organisations",
+      "description": "Digital twins supporting the analysis of organisational interactions, evaluation of potential actions and decision-making within networks of organisations.",
+      "supervision": "Adel Noureddine; José Enrique Armendáriz-Iñigo",
+      "partner": "Universidad Pública de Navarra (joint PhD)"
+    },
+    {
+      "name": "Antonio De Jesus Menchaca Martinez",
+      "start": "October 2025",
+      "topic": "Resource-Efficient Scientific Software for Human Digital Twins",
+      "description": "Exploring software optimisation, MPI and GPU implementations and computing configurations to improve the scalability and resource efficiency of scientific simulations for human organ digital twins.",
+      "supervision": "María Villarroya Gaudó",
+      "partner": "Universidad de Zaragoza (joint PhD)"
+    },
+    {
+      "name": "Pascaline Dagher",
+      "start": "January 2026",
+      "topic": "Decentralised Coordination of Electric Vehicles in Sustainable Microgrids",
+      "description": "Developing dynamic coordination mechanisms for vehicle charging and discharging, balancing renewable energy utilisation, carbon emissions, economic costs and fairness.",
+      "supervision": "Léo Mendiboure; Mikel Celaya",
+      "partner": "Universidad Pública de Navarra (joint PhD)"
+    },
+    {
+      "name": "Jad El Khazzaka",
+      "start": "October 2026",
+      "topic": "Model Validity and Composition for Digital Twins",
+      "description": "Characterising model validity to support selection and composition according to user requirements, available data and expected prediction accuracy.",
+      "supervision": "Ahang Zuo; Julien DeAntoni (Inria, Nice)",
+      "partner": "PEPR EDT"
+    },
+    {
+      "name": "Adam Dhainy",
+      "start": "November 2026",
+      "topic": "Quality-Driven Configuration and Deployment of Digital Twins",
+      "description": "Configuring and deploying digital twins while managing trade-offs between computational resources, energy consumption and quality of services.",
+      "supervision": "Benoît Combemale (Inria, Rennes)",
+      "partner": "PEPR EDT"
+    },
+    {
+      "name": "Adja Fatou Basse",
+      "start": "November 2026",
+      "topic": "Energy Characterisation and Optimisation of CI/CD Pipelines",
+      "description": "Characterising energy consumption of individual CI/CD jobs, constructing project-level energy profiles and developing recommendations for more efficient pipelines.",
+      "supervision": "Yasmina Bouizem; Philippe Roose; Sergio Ilarri Artigas",
+      "partner": "Universidad de Zaragoza (joint PhD)"
+    },
+    {
+      "name": "Sterenn Roux",
+      "start": "October 2023",
+      "topic": "Web Privacy and Hidden User Tracking",
+      "description": "Investigating hidden user tracking in web redirect chains. Defence scheduled for 9 December 2026.",
+      "supervision": "Walter Rudametkin; Samuel Pelissier",
+      "partner": "Creach Labs / CyberSchool"
+    }
+  ],
+  "completed": [
+    {
+      "name": "Ivan Paez",
+      "period": "2012–2015",
+      "topic": "Predictive Software Adaptation",
+      "supervision": "Jean-Marc Jézéquel"
+    },
+    {
+      "name": "Inti Gonzalez Herrera",
+      "period": "2012–2015",
+      "topic": "Resource-Aware Virtual Machines",
+      "supervision": "Olivier Barais"
+    },
+    {
+      "name": "Jacky Bourgeois",
+      "period": "2012–2015",
+      "topic": "Smart Homes and Renewable Energy",
+      "supervision": "Benoit Baudry; Gerd Kortuem (The Open University)"
+    },
+    {
+      "name": "Francisco Javier Acosta Padilla",
+      "period": "2012–2016",
+      "topic": "Context-Aware Adaptive Systems",
+      "supervision": "Frédéric Weis"
+    },
+    {
+      "name": "Ludovic Mouline",
+      "period": "2015–2019",
+      "topic": "Context Modelling and Runtime Decision-Making",
+      "supervision": "Olivier Barais; Yves Le Traon (University of Luxembourg)"
+    },
+    {
+      "name": "Antoine Cheron",
+      "period": "2018–2021",
+      "topic": "Evolvable Web APIs",
+      "supervision": "Olivier Barais; Fabernovel collaboration"
+    },
+    {
+      "name": "June Benvegnu-Salou",
+      "period": "2018–2022",
+      "topic": "Approximate Scientific Computing",
+      "supervision": "Benoit Combemale; Jean-Raynald de Dreuzy"
+    }
+  ],
+  "previous": [
+    {
+      "name": "Alif Akbar-Pranata",
+      "start": "2018",
+      "status": "not completed",
+      "description": "Chaos testing and distributed system resilience (doctoral research initiated in 2018; no completed degree listed)."
+    }
+  ]
+}

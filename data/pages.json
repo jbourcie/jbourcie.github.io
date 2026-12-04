@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "",
+    "label": "Home",
+    "title": "Full Professor of Computer Science | Johann Bourcier",
+    "description": "Johann Bourcier, Full Professor of Computer Science at UPPA, LIUPPA researcher and Head of ISA NUM.",
+    "fr": {
+      "label": "Accueil",
+      "title": "Professeur des universités en informatique | Johann Bourcier",
+      "description": "Johann Bourcier, professeur des universités en informatique à l’UPPA, chercheur au LIUPPA et directeur d’ISA NUM."
+    }
+  },
+  {
+    "slug": "research",
+    "label": "Research",
+    "title": "Research | Johann Bourcier",
+    "description": "Adaptive software systems, digital twins and sustainable software engineering.",
+    "fr": {
+      "label": "Recherche",
+      "title": "Recherche | Johann Bourcier",
+      "description": "Systèmes logiciels adaptatifs, jumeaux numériques, génie logiciel durable et projets de recherche collaboratifs."
+    }
+  },
+  {
+    "slug": "phd",
+    "label": "PhD Supervision",
+    "title": "PhD Supervision | Johann Bourcier",
+    "description": "Current and former doctoral researchers and international collaborations.",
+    "fr": {
+      "label": "Doctorat",
+      "title": "Encadrement doctoral | Johann Bourcier",
+      "description": "Thèses en cours, thèses soutenues et partenariats doctoraux internationaux."
+    }
+  },
+  {
+    "slug": "publications",
+    "label": "Publications",
+    "title": "Publications | Johann Bourcier",
+    "description": "Selected scientific publications and bibliographic profiles.",
+    "fr": {
+      "label": "Publications",
+      "title": "Publications | Johann Bourcier",
+      "description": "Publications scientifiques sélectionnées et bibliographie issue de HAL et d’ORCID."
+    }
+  },
+  {
+    "slug": "teaching",
+    "label": "Teaching",
+    "title": "Teaching & Engineering Education | Johann Bourcier",
+    "description": "Engineering education, DevOps, project-based learning and continuous curriculum evolution.",
+    "fr": {
+      "label": "Enseignement",
+      "title": "Enseignement et formation d’ingénieurs | Johann Bourcier",
+      "description": "Formation des ingénieurs, DevOps, pédagogie par projets et évolution continue des enseignements."
+    }
+  },
+  {
+    "slug": "leadership",
+    "label": "Leadership",
+    "title": "Academic Leadership | Johann Bourcier",
+    "description": "ISA NUM, accreditation, research leadership and institutional responsibilities.",
+    "fr": {
+      "label": "Responsabilités",
+      "title": "Responsabilités universitaires | Johann Bourcier",
+      "description": "Développement d’ISA NUM, accréditation, animation scientifique et responsabilités institutionnelles."
+    }
+  },
+  {
+    "slug": "service",
+    "label": "Service & Outreach",
+    "title": "Academic Service & Outreach | Johann Bourcier",
+    "description": "Scientific reviewing, conferences, doctoral examination, recruitment and public engagement.",
+    "fr": {
+      "label": "Communauté et médiation",
+      "title": "Communauté scientifique et médiation | Johann Bourcier",
+      "description": "Évaluation scientifique, conférences, jurys de thèse, recrutement et médiation scientifique."
+    }
+  },
+  {
+    "slug": "about",
+    "label": "About & CV",
+    "title": "About & CV | Johann Bourcier",
+    "description": "Academic journey, personal interests and professional contact.",
+    "fr": {
+      "label": "Parcours et CV",
+      "title": "Parcours et CV | Johann Bourcier",
+      "description": "Parcours universitaire, centres d’intérêt et contact professionnel."
+    }
+  }
+]

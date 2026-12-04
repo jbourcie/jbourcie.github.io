@@ -1,0 +1,637 @@
+{
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/",
+      "screenshot": "desktop-en-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/research/",
+      "screenshot": "desktop-en-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/phd/",
+      "screenshot": "desktop-en-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/publications/",
+      "screenshot": "desktop-en-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/teaching/",
+      "screenshot": "desktop-en-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/leadership/",
+      "screenshot": "desktop-en-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/service/",
+      "screenshot": "desktop-en-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/about/",
+      "screenshot": "desktop-en-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/",
+      "screenshot": "desktop-fr-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/research/",
+      "screenshot": "desktop-fr-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/phd/",
+      "screenshot": "desktop-fr-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/publications/",
+      "screenshot": "desktop-fr-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/teaching/",
+      "screenshot": "desktop-fr-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/leadership/",
+      "screenshot": "desktop-fr-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/service/",
+      "screenshot": "desktop-fr-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "desktop",
+      "lang": "fr",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "page": "/fr/about/",
+      "screenshot": "desktop-fr-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/",
+      "screenshot": "tablet-en-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/research/",
+      "screenshot": "tablet-en-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/phd/",
+      "screenshot": "tablet-en-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/publications/",
+      "screenshot": "tablet-en-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/teaching/",
+      "screenshot": "tablet-en-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/leadership/",
+      "screenshot": "tablet-en-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/service/",
+      "screenshot": "tablet-en-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "en",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/about/",
+      "screenshot": "tablet-en-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/",
+      "screenshot": "tablet-fr-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/research/",
+      "screenshot": "tablet-fr-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/phd/",
+      "screenshot": "tablet-fr-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/publications/",
+      "screenshot": "tablet-fr-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/teaching/",
+      "screenshot": "tablet-fr-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/leadership/",
+      "screenshot": "tablet-fr-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/service/",
+      "screenshot": "tablet-fr-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "tablet",
+      "lang": "fr",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "page": "/fr/about/",
+      "screenshot": "tablet-fr-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/",
+      "screenshot": "mobile-en-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/research/",
+      "screenshot": "mobile-en-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/phd/",
+      "screenshot": "mobile-en-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/publications/",
+      "screenshot": "mobile-en-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/teaching/",
+      "screenshot": "mobile-en-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/leadership/",
+      "screenshot": "mobile-en-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/service/",
+      "screenshot": "mobile-en-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/about/",
+      "screenshot": "mobile-en-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/",
+      "screenshot": "mobile-fr-home.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/research/",
+      "screenshot": "mobile-fr-research.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/phd/",
+      "screenshot": "mobile-fr-phd.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/publications/",
+      "screenshot": "mobile-fr-publications.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/teaching/",
+      "screenshot": "mobile-fr-teaching.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/leadership/",
+      "screenshot": "mobile-fr-leadership.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/service/",
+      "screenshot": "mobile-fr-service.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    },
+    {
+      "device": "mobile",
+      "lang": "fr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": "/fr/about/",
+      "screenshot": "mobile-fr-about.png",
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false,
+      "browserErrors": []
+    }
+  ],
+  "extraChecks": [
+    "Navigation by clicks",
+    "In-page anchors",
+    "Keyboard skip link",
+    "320px width and 200% text",
+    "Language switching on all 16 pages",
+    "Navigation and language switching without JavaScript"
+  ]
+}

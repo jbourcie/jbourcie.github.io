@@ -1,1 +1,16 @@
-theme: jekyll-theme-slate
+title: Johann Bourcier
+url: https://jbourcie.github.io
+baseurl: ""
+exclude:
+  - AGENTS.md
+  - CONTENT_REVIEW.md
+  - README.md
+  - data
+  - docs
+  - scripts
+  - templates
+  - tests
+  - test-results
+  - node_modules
+  - package.json
+  - package-lock.json

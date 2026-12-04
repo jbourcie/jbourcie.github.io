@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="{{URL}}">
+{{ALTERNATES}}
+<meta property="og:locale" content="{{OG_LOCALE}}">
+<meta property="og:locale:alternate" content="{{OG_OTHER_LOCALE}}">
+  <meta name="theme-color" content="#142d45">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Johann Bourcier">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{URL}}">
+  <meta property="og:image" content="https://jbourcie.github.io/assets/images/johann-bourcier.jpg">
+  <meta property="og:image:alt" content="Johann Bourcier">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+{{STRUCTURED_DATA}}
+</head>
+<body id="top">
+  <a class="skip" href="#main">{{SKIP}}</a>
+  <header class="site-header">
+    <div class="wrap masthead"><a class="brand" href="{{HOME_URL}}">Johann Bourcier<span>{{TAGLINE}}</span></a><div class="header-tools">{{LANGUAGE_NAV}}<a class="contact-link" href="mailto:johann.bourcier@univ-pau.fr">{{CONTACT}}</a></div></div>
+    <div class="wrap"><nav class="main-nav" aria-label="{{MAIN_NAV}}">{{NAVIGATION}}</nav></div>
+  </header>
+  <main id="main" tabindex="-1">{{CONTENT}}</main>
+  <footer class="site-footer">
+    <div class="wrap affiliations" aria-label="{{AFFILIATIONS}}">{{LOGOS}}</div>
+    <div class="wrap footer-bottom"><span>Johann Bourcier · UPPA · Anglet, France</span><div><a href="mailto:johann.bourcier@univ-pau.fr">{{CONTACT}}</a><a href="/baskwave.studio/">Baskwave Studio</a><a href="#top">{{BACK_TOP}}</a></div></div>
+  </footer>
+</body>
+</html>

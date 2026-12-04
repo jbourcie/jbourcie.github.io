@@ -1,0 +1,170 @@
+[
+  {
+    "title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
+    "source": "https://api.crossref.org/works/10.1145%2F3774904.3792414",
+    "matched": true,
+    "doi": "10.1145/3774904.3792414",
+    "registered_title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
+    "authors": [
+      "Samuel Pélissier",
+      "Naif Mehanna",
+      "Sterenn Roux",
+      "Quentin Perez",
+      "Walter Rudametkin",
+      "Johann Bourcier",
+      "Pierre Laperdrix"
+    ]
+  },
+  {
+    "title": "Gotta Catch 'em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain",
+    "source": "https://api.crossref.org/works/10.1145%2F3774944",
+    "matched": true,
+    "doi": "10.1145/3774944",
+    "registered_title": "Gotta Catch ’em all: On the Web Tracking Practices of a Deal-Sharing Conglomerate and their Heavy Reliance on Redirect Chain",
+    "authors": [
+      "Sterenn Roux",
+      "Samuel Pélissier",
+      "Johann Bourcier",
+      "Walter Rudametkin",
+      "Pierre Laperdrix",
+      "Naif Mehanna"
+    ]
+  },
+  {
+    "title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models",
+    "source": "https://api.crossref.org/works/10.5194%2Fhess-30-5571-2026",
+    "matched": true,
+    "doi": "10.5194/hess-30-5571-2026",
+    "registered_title": "Technical note: HydroModPy (v1.0) – a Python toolbox for deploying catchment-scale shallow groundwater models",
+    "authors": [
+      "Alexandre Gauvain",
+      "Ronan Abhervé",
+      "Bastien Boivin",
+      "Alexandre Coche",
+      "Martin Le Mesnil",
+      "Tristan Babey",
+      "Enzo Maugan",
+      "Théa Touzeau",
+      "Imene Issolah",
+      "Clément Roques",
+      "Camille Bouchez",
+      "Jean Marçais",
+      "Sarah Leray",
+      "Etienne Marti",
+      "Etienne Bresciani",
+      "Ronny Figueroa",
+      "Mathias Pélissier",
+      "Simon Carlier",
+      "Luca Guillaumot",
+      "Rock S. Bagagnan",
+      "Camille Vautier",
+      "Laurent Longuevergne",
+      "June Sallou",
+      "Johan Bourcier",
+      "Benoit Combemale",
+      "Philip Brunner",
+      "Luc Aquilina",
+      "Jean-Raynald de Dreuzy"
+    ]
+  },
+  {
+    "title": "When Scientific Software Meets Software Engineering",
+    "source": "https://api.crossref.org/works/10.1109%2Fmc.2021.3102299",
+    "matched": true,
+    "doi": "10.1109/mc.2021.3102299",
+    "registered_title": "When Scientific Software Meets Software Engineering",
+    "authors": [
+      "Dorian Leroy",
+      "June Sallou",
+      "Johann Bourcier",
+      "Benoit Combemale"
+    ]
+  },
+  {
+    "title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing",
+    "source": "https://api.crossref.org/works/10.1109%2Fglobecom46510.2021.9685879",
+    "matched": true,
+    "doi": "10.1109/globecom46510.2021.9685879",
+    "registered_title": "ChaT: Evaluation of Reconfigurable Distributed Network Systems Using Metamorphic Testing",
+    "authors": [
+      "Alif Akbar Pranata",
+      "Olivier Barais",
+      "Johann Bourcier",
+      "Ludovic Noirie"
+    ]
+  },
+  {
+    "title": "Detection and Analysis of Behavioral T-Patterns in Debugging Activities",
+    "source": "https://api.crossref.org/works/10.1145%2F3196398.3196452",
+    "matched": true,
+    "doi": "10.1145/3196398.3196452",
+    "registered_title": "Detection and analysis of behavioral T-patterns in debugging activities",
+    "authors": [
+      "César Soto-Valero",
+      "Johann Bourcier",
+      "Benoit Baudry"
+    ]
+  },
+  {
+    "title": "Scapegoat: Spotting Abnormal Resource Usage in Component-Based Reconfigurable Software Systems",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jss.2016.02.027",
+    "matched": true,
+    "doi": "10.1016/j.jss.2016.02.027",
+    "registered_title": "ScapeGoat: Spotting abnormal resource usage in component-based reconfigurable software systems",
+    "authors": [
+      "I. Gonzalez-Herrera",
+      "J. Bourcier",
+      "E. Daubert",
+      "W. Rudametkin",
+      "O. Barais",
+      "F. Fouquet",
+      "J.M. Jézéquel",
+      "B. Baudry"
+    ]
+  },
+  {
+    "title": "Multitier Diversification in Web-Based Software Applications",
+    "source": "https://api.crossref.org/works/10.1109%2Fms.2014.150",
+    "matched": true,
+    "doi": "10.1109/ms.2014.150",
+    "registered_title": "Multitier Diversification in Web-Based Software Applications",
+    "authors": [
+      "Simon Allier",
+      "Olivier Barais",
+      "Benoit Baudry",
+      "Johann Bourcier",
+      "Erwan Daubert",
+      "Franck Fleurey",
+      "Martin Monperrus",
+      "Hui Song",
+      "Maxime Tricoire"
+    ]
+  },
+  {
+    "title": "A Prediction-Driven Adaptation Approach for Self-Adaptive Sensor Networks",
+    "source": "https://api.crossref.org/works?query.title=A+Prediction-Driven+Adaptation+Approach+for+Self-Adaptive+Sensor+Networks&rows=1",
+    "matched": true,
+    "doi": "10.1145/2593929.2593941",
+    "registered_title": "A prediction-driven adaptation approach for self-adaptive sensor networks",
+    "authors": [
+      "Ivan Dario Paez Anaya",
+      "Viliam Simko",
+      "Johann Bourcier",
+      "Noël Plouzeau",
+      "Jean-Marc Jézéquel"
+    ]
+  },
+  {
+    "title": "Surrogate-Assisted Optimisation of Composite Applications in Mobile Ad Hoc Networks",
+    "source": "https://api.crossref.org/works?query.title=Surrogate-Assisted+Optimisation+of+Composite+Applications+in+Mobile+Ad+Hoc+Networks&rows=1",
+    "matched": true,
+    "doi": "10.1145/2576768.2598307",
+    "registered_title": "Surrogate-assisted optimisation of composite applications in mobile ad hoc networks",
+    "authors": [
+      "Dionysios Efstathiou",
+      "Peter McBurney",
+      "Steffen Zschaler",
+      "Johann Bourcier"
+    ]
+  }
+]
