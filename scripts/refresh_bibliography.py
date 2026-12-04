@@ -80,8 +80,10 @@ def hal_records():
     return validate(out)
 
 
-def orcid_records():
+def orcid_records(known_records=None):
     out = []
+    known_titles = {title_key(r['title']) for r in (known_records or [])}
+    known_dois = {doi(r.get('doi')) for r in (known_records or []) if r.get('doi')}
     data = fetch('https://pub.orcid.org/v3.0/' + ORCID + '/works')
     for group in data['group']:
         summaries = group['work-summary']
@@ -91,7 +93,19 @@ def orcid_records():
         date = w.get('publication-date') or {}
         ids = [external for summary in summaries for external in (summary.get('external-ids') or {}).get('external-id', [])]
         identifier = next((doi(x.get('external-id-value')) for x in ids if x.get('external-id-type') == 'doi' and x.get('external-id-relationship') == 'self'), '')
-        out.append({'title': w['title']['title']['value'], 'authors': [], 'year': (date.get('year') or {}).get('value'), 'venue': (w.get('journal-title') or {}).get('value', ''), 'doi': identifier, 'hal': '', 'source': 'ORCID'})
+        title = w['title']['title']['value']
+        authors = []
+        work_url = ''
+        if known_records is not None and title_key(title) not in known_titles and (not identifier or identifier not in known_dois):
+            detail_url = 'https://pub.orcid.org/v3.0/' + ORCID + '/work/' + str(w['put-code'])
+            detail = fetch(detail_url)
+            if title_key(detail['title']['title']['value']) != title_key(title):
+                raise ValueError('ORCID work detail does not match its summary')
+            contributors = (detail.get('contributors') or {}).get('contributor', [])
+            authors = [(c.get('credit-name') or {}).get('value', '') for c in contributors]
+            authors = [name for name in authors if name]
+            work_url = detail_url
+        out.append({'title': title, 'authors': authors, 'year': (date.get('year') or {}).get('value'), 'venue': (w.get('journal-title') or {}).get('value', ''), 'doi': identifier, 'hal': '', 'source': 'ORCID', **({'metadata_source': work_url} if work_url else {})})
     return validate(out)
 
 
@@ -123,30 +137,55 @@ def merge(records):
     return sorted((g[1] for g in groups), key=lambda r: (-int(r.get('year') or 0), r['title'].casefold()))
 
 
-def render(records, compact=False):
+def citation_id(record):
+    import hashlib
+    key = doi(record.get('doi')) or title_key(record['title'])
+    return 'work-' + hashlib.sha256(key.encode()).hexdigest()[:12]
+
+
+def bibtex(record):
+    """Export only known fields; do not infer a publication type from its title."""
+    def escape(value):
+        special = {'\\': r'\textbackslash{}', '{': r'\{', '}': r'\}', '%': r'\%', '&': r'\&', '_': r'\_', '#': r'\#', '$': r'\$'}
+        return ''.join(special.get(char, char) for char in str(value))
+    fields = {'title': record['title']}
+    if record.get('authors'):
+        fields['author'] = ' and '.join(record['authors'])
+    for key, source in [('year', 'year'), ('howpublished', 'venue'), ('doi', 'doi'), ('url', 'hal')]:
+        if record.get(source):
+            fields[key] = doi(record[source]) if key == 'doi' else record[source]
+    return '@misc{' + citation_id(record) + ',\n' + ',\n'.join('  ' + k + ' = {' + escape(v) + '}' for k, v in fields.items()) + '\n}\n'
+
+
+def render(records, lang='en'):
     esc = lambda v: html.escape(str(v or ''), quote=True)
-    parts = ['<div class="entries">']
+    parts = ['<ol class="bibliography">']
     for r in records:
         links = []
         identifier = doi(r.get('doi'))
-        url = 'https://doi.org/' + quote(identifier, safe='/()') if identifier else r.get('hal', '')
-        title = esc(r['title'])
-        if url.startswith('https://'):
-            title = '<a href="' + esc(url) + '">' + title + '</a>'
-        if r.get('hal', '').startswith('https://'):
-            links.append('<a href="' + esc(r['hal']) + '">HAL</a>')
         if identifier:
             links.append('<a href="https://doi.org/' + esc(quote(identifier, safe='/()')) + '">DOI</a>')
+        if r.get('hal', '').startswith('https://'):
+            links.append('<a href="' + esc(r['hal']) + '">HAL</a>')
         if not links and r.get('source') == 'ORCID':
             links.append('<a href="https://orcid.org/' + ORCID + '">ORCID</a>')
-        meta = ' · '.join(str(x) for x in [r.get('venue'), r.get('year')] if x)
-        authors = '<p class="authors">' + esc(', '.join(r['authors'])) + '</p>' if not compact and r.get('authors') else ''
-        references = '<p class="publication-links">' + ' · '.join(links) + '</p>' if links and not compact else ''
-        parts.append('<article><h3>' + title + '</h3>' + authors + '<p class="meta">' + esc(meta) + '</p>' + references + '</article>')
-    return '\n'.join(parts) + '</div>'
+        links.append('<a href="/publications/bibtex/' + citation_id(r) + '.bib" download>BibTeX</a>')
+        authors = []
+        for author in r.get('authors', []):
+            name = esc(author)
+            if title_key(author) in {'johannbourcier', 'johanbourcier', 'jbourcier', 'bourcierj', 'bourcierjohann', 'bourcierjohan'}:
+                name = '<strong>' + name + '</strong>'
+            authors.append(name)
+        author_stop = '' if authors and r['authors'][-1].rstrip().endswith(('.', '?', '!')) else '.'
+        author_list = '<span class="citation-authors">' + ', '.join(authors) + author_stop + '</span> ' if authors else ''
+        title_stop = '' if r['title'].rstrip().endswith(('.', '?', '!')) else '.'
+        meta = ' · '.join(esc(x) for x in [r.get('venue'), r.get('year')] if x)
+        parts.append('<li data-citation="' + citation_id(r) + '"><p>' + author_list + '<span class="citation-title">' + esc(r['title']) + title_stop + '</span> <span class="citation-venue">' + meta + '.</span> <span class="publication-links">' + ' · '.join(links) + '</span></p></li>')
+    return '\n'.join(parts) + '</ol>'
 
 
 def atomic_write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent, delete=False) as handle:
         temporary = Path(handle.name)
         handle.write(text)
@@ -159,7 +198,7 @@ def atomic_write(path, text):
 def main():
     # Complete retrieval, validation and rendering before the first write.
     hal = hal_records()
-    orcid = orcid_records()
+    orcid = orcid_records(hal)
     records = merge(hal + orcid)
     try:
         from .build_site import render_site

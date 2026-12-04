@@ -158,12 +158,16 @@
   },
   {
     "title": "ICPE 2021 general chairs welcome",
-    "authors": [],
+    "authors": [
+      "Bourcier, J.",
+      "Jiang, Z.M.J."
+    ],
     "year": "2021",
     "venue": "ICPE 2021 - Proceedings of the ACM/SPEC International Conference on Performance Engineering",
     "doi": "",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126634"
   },
   {
     "title": "When Scientific Software Meets Software Engineering",
@@ -224,12 +228,47 @@
   },
   {
     "title": "ECAS 2018 Foreword: 3rd Workshop on Engineering Collective Adaptive Systems",
-    "authors": [],
+    "authors": [
+      "Cabri, G.",
+      "Dobson, S.",
+      "De Sanctis, M.",
+      "Bourcier, J.",
+      "Schiendorfer, A.",
+      "Dustdar, S.",
+      "Damiani, F.",
+      "Musolesi, M.",
+      "Wirsing, M.",
+      "Hillston, J.",
+      "Viroli, M.",
+      "Bortolussi, L.",
+      "Teuscher, C.",
+      "Massink, M.",
+      "Gallo, F.",
+      "Trubiani, C.",
+      "Spalazzese, R.",
+      "Iovino, L.",
+      "Pahl, C.",
+      "Klös, V.",
+      "Geihs, K.",
+      "Caporuscio, M.",
+      "Loreti, M.",
+      "Inverardi, P.",
+      "Lewis, P.",
+      "Markey, N.",
+      "Melgratti, H.",
+      "Bagnoli, F.",
+      "Clarke, S.",
+      "Di Marzo Serugendo, G.",
+      "Powers, S.",
+      "Mourshed, M.",
+      "Coore, D."
+    ],
     "year": "2019",
     "venue": "Proceedings - 2018 IEEE 3rd International Workshops on Foundations and Applications of Self* Systems, FAS*W 2018",
     "doi": "10.1109/fas-w.2018.00009",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126667"
   },
   {
     "title": "A Temporal Model for Interactive Diagnosis of Adaptive Systems",
@@ -295,12 +334,21 @@
   },
   {
     "title": "Raising Time Awareness in Model-Driven Engineering: Vision Paper",
-    "authors": [],
+    "authors": [
+      "Benelallam, A.",
+      "Hartmann, T.",
+      "Mouline, L.",
+      "Fouquet, F.",
+      "Bourcier, J.",
+      "Barais, O.",
+      "Le Traon, Y."
+    ],
     "year": "2017",
     "venue": "Proceedings - ACM/IEEE 20th International Conference on Model Driven Engineering Languages and Systems, MODELS 2017",
     "doi": "10.1109/models.2017.11",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126660"
   },
   {
     "title": "Weaving Rules into Models@run.time for Embedded Smart Systems",
@@ -671,12 +719,16 @@
   },
   {
     "title": "Autonomic flap damping mechanisms for utility based service selection",
-    "authors": [],
+    "authors": [
+      "Bourcier, J.",
+      "McCann, J."
+    ],
     "year": "2010",
     "venue": "Proceedings of the 7th IEEE International Conference and Workshop on Engineering of Autonomic and Autonomous Systems, EASe 2010",
     "doi": "10.1109/ease.2010.11",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126652"
   },
   {
     "title": "Building smart home pervasive services",
@@ -708,56 +760,91 @@
   },
   {
     "title": "Autonomic iPOJO: Towards self-managing middleware for ubiquitous systems",
-    "authors": [],
+    "authors": [
+      "Diaconescu, A.",
+      "Bourcier, J.",
+      "Escoffier, C."
+    ],
     "year": "2008",
     "venue": "Proceedings - 4th IEEE International Conference on Wireless and Mobile Computing, Networking and Communication, WiMob 2008",
     "doi": "10.1109/wimob.2008.89",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126657"
   },
   {
     "title": "Towards a home application server",
-    "authors": [],
+    "authors": [
+      "Escoffier, C.",
+      "Bourcier, J.",
+      "Lalanda, P.",
+      "Yu, J."
+    ],
     "year": "2008",
     "venue": "2008 5th IEEE Consumer Communications and Networking Conference, CCNC 2008",
     "doi": "10.1109/ccnc08.2007.78",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126674"
   },
   {
     "title": "A multi-protocol service-oriented platform for home control applications",
-    "authors": [],
+    "authors": [
+      "Bottaro, A.",
+      "Bourcier, J.",
+      "Escoffier, C.",
+      "Donsez, D.",
+      "Lalanda, P."
+    ],
     "year": "2007",
     "venue": "2007 4th Annual IEEE Consumer Communications and Networking Conference, CCNC 2007",
     "doi": "10.1109/ccnc.2007.239",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126670"
   },
   {
     "title": "Context-aware service composition in a home control gateway",
-    "authors": [],
+    "authors": [
+      "Bottaro, A.",
+      "Bourcier, J.",
+      "Escoffier, C.",
+      "Lalanda, P."
+    ],
     "year": "2007",
     "venue": "2007 IEEE International Conference on Pervasive Services, ICPS",
     "doi": "10.1109/perser.2007.4283920",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126669"
   },
   {
     "title": "A dynamic-SOA home control gateway",
-    "authors": [],
+    "authors": [
+      "Bourcier, J.",
+      "Chazalet, A.",
+      "Desertot, M.",
+      "Escoffier, C.",
+      "Marin, C."
+    ],
     "year": "2006",
     "venue": "Proceedings - 2006 IEEE International Conference on Services Computing, SCC 2006",
     "doi": "10.1109/scc.2006.5",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126659"
   },
   {
     "title": "Towards autonomic residential gateways",
-    "authors": [],
+    "authors": [
+      "Lalanda, P.",
+      "Bourcier, J."
+    ],
     "year": "2006",
     "venue": "Proceedings for ICPS:2006 International Conference on Pervasive Services",
     "doi": "",
     "hal": "",
-    "source": "ORCID"
+    "source": "ORCID",
+    "metadata_source": "https://pub.orcid.org/v3.0/0000-0003-2947-9150/work/153126637"
   }
 ]

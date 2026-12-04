@@ -42,6 +42,28 @@ class BibliographyTests(unittest.TestCase):
         with patch.object(bib, 'fetch', return_value={'group': [{'work-summary': [summary, secondary]}]}):
             self.assertEqual(bib.orcid_records()[0]['doi'], '10.1234/work')
 
+    def test_orcid_contributors_only_for_unmatched_works(self):
+        summary = {'put-code': 7, 'title': {'title': {'value': 'Work'}}, 'external-ids': None}
+        detail = {'title': {'title': {'value': 'Work'}}, 'contributors': {'contributor': [{'credit-name': {'value': 'Bourcier, J.'}}, {'credit-name': {'value': 'Other, A.'}}]}}
+        with patch.object(bib, 'fetch', side_effect=[{'group': [{'work-summary': [summary]}]}, detail]) as fetch:
+            record = bib.orcid_records([])[0]
+            self.assertEqual(record['authors'], ['Bourcier, J.', 'Other, A.'])
+            self.assertEqual(fetch.call_count, 2)
+            self.assertTrue(record['metadata_source'].endswith('/work/7'))
+        with patch.object(bib, 'fetch', return_value={'group': [{'work-summary': [summary]}]}) as fetch:
+            bib.orcid_records([{'title': 'Work', 'authors': ['Known author']}])
+            self.assertEqual(fetch.call_count, 1)
+
+    def test_citation_export_and_author_highlight(self):
+        record = {'title': 'Models {A} & B', 'authors': ['Bourcier, J.', 'Someone Else'], 'doi': '10.1234/abc', 'year': 2026}
+        export = bib.bibtex(record)
+        self.assertIn(r'title = {Models \{A\} \& B}', export)
+        self.assertIn('author = {Bourcier, J. and Someone Else}', export)
+        markup = bib.render([record])
+        self.assertIn('<strong>Bourcier, J.</strong>', markup)
+        self.assertNotIn('<strong>Someone Else</strong>', markup)
+        self.assertIn(bib.citation_id(record) + '.bib', markup)
+
     def test_upstream_failure_preserves_every_file(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

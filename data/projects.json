@@ -1,0 +1,180 @@
+{
+  "featured": {
+    "id": "edt",
+    "name": "PEPR Engineering Digital Twins (EDT)",
+    "period": "2026–2031",
+    "url": "https://www.edtlab.fr/en/",
+    "url_fr": "https://www.edtlab.fr/fr/",
+    "paragraphs": [
+      {
+        "en": "Engineering Digital Twins is my main current collaborative research programme. Funded by France 2030, it brings together software engineering, modelling and simulation, scientific computing and data-driven methods to establish sound foundations for engineering digital twins. Its ambitions include reusable scientific methods, a shared engineering platform and demonstrators grounded in real use cases.",
+        "fr": "Engineering Digital Twins est mon principal programme de recherche collaborative actuel. Financé par France 2030, il réunit génie logiciel, modélisation et simulation, calcul scientifique et approches fondées sur les données pour établir des bases solides à l’ingénierie des jumeaux numériques. Il vise notamment des méthodes scientifiques réutilisables, une plateforme d’ingénierie partagée et des démonstrateurs ancrés dans des cas d’usage concrets."
+      },
+      {
+        "en": "My contribution focuses on making the assumptions and validity of models explicit so that they can be selected and composed for a given question, available data and expected accuracy. I also investigate how model and digital twin configurations can reconcile scientific quality, performance and resource efficiency.",
+        "fr": "Ma contribution porte sur l’explicitation des hypothèses et de la validité des modèles, afin de les sélectionner et de les composer en fonction d’une question, des données disponibles et de la précision attendue. J’étudie également comment configurer les modèles et les jumeaux numériques pour concilier qualité scientifique, performances et efficacité dans l’utilisation des ressources."
+      }
+    ],
+    "work_packages": [
+      {
+        "name": "PC1 — CATALYST: the Reliable Hybrid Model Forge",
+        "url": "https://www.edtlab.fr/en/focused-projects/fp1",
+        "text": {
+          "en": "Within PC1, I contribute to WP1, officially named “Interface for Hybridization(s)”. This work concerns the characterization of heterogeneous models and their functional and extra-functional interfaces, providing the information needed for informed selection, hybridization and validity assessment. The official project description identifies UPPA as the WP1 leading institution.",
+          "fr": "Au sein de PC1, je contribue au WP1, dont l’intitulé officiel est « Interface for Hybridization(s) ». Ces travaux portent sur la caractérisation des modèles hétérogènes et sur leurs interfaces fonctionnelles et extrafonctionnelles, afin de fournir les informations nécessaires à leur sélection, à leur hybridation et à l’évaluation de leur validité. La fiche officielle désigne l’UPPA comme établissement pilote du WP1."
+        }
+      },
+      {
+        "name": "PC2 — DTCOMPOSE",
+        "url": "https://www.edtlab.fr/en/focused-projects/fp2",
+        "text": {
+          "en": "In PC2, my work addresses the composition and configuration of digital twin architectures under quality and resource constraints. This connects with the project’s reference-architecture work, which explicitly considers variability, fidelity and uncertainty, and with its ambition to build interoperable twins from modular components.",
+          "fr": "Dans PC2, mes travaux concernent la composition et la configuration des architectures de jumeaux numériques sous contraintes de qualité et de ressources. Ils rejoignent les travaux du projet sur les architectures de référence, qui prennent explicitement en compte la variabilité, la fidélité et l’incertitude, ainsi que l’ambition de construire des jumeaux interopérables à partir de composants modulaires."
+        }
+      }
+    ],
+    "doctoral": [
+      {
+        "name": "Jad El Khazzaka",
+        "text": {
+          "en": "Model validity and composition: characterizing when a scientific model is suitable for a scenario and using this knowledge to guide model selection and composition. This work connects PC1 to collaboration with Julien DeAntoni at Inria Nice.",
+          "fr": "Validité et composition des modèles : caractériser les situations dans lesquelles un modèle scientifique est pertinent et exploiter ces connaissances pour guider sa sélection et sa composition. Ces travaux s’inscrivent dans PC1 et dans la collaboration avec Julien DeAntoni à Inria Nice."
+        }
+      },
+      {
+        "name": "Adam Dhainy",
+        "text": {
+          "en": "Quality-driven configuration and deployment: selecting and composing digital twin architectures while balancing computational resources, energy consumption and quality of service. This complementary PC2 research is conducted with Benoît Combemale at Inria Rennes.",
+          "fr": "Configuration et déploiement guidés par la qualité : sélectionner et composer des architectures de jumeaux numériques en arbitrant entre ressources de calcul, consommation énergétique et qualité de service. Ces recherches complémentaires, inscrites dans PC2, sont menées avec Benoît Combemale à Inria Rennes."
+        }
+      }
+    ],
+    "sources": [
+      "https://www.edtlab.fr/en/program",
+      "https://www.edtlab.fr/en/focused-projects/fp1",
+      "https://www.edtlab.fr/en/focused-projects/fp2"
+    ],
+    "participation_source": "Owner-confirmed contribution areas; official PC1/PC2 descriptions and doctoral listings. No national coordination role asserted."
+  },
+  "historical": [
+    {
+      "id": "profile",
+      "name": "PROFILE · CominLabs",
+      "period": "2016–2019",
+      "url": "https://profile.diverse-team.fr/",
+      "context": {
+        "en": "An interdisciplinary project on online profiling, bringing together computer science, law and sociology to understand privacy risks and means of protection.",
+        "fr": "Projet interdisciplinaire sur le profilage en ligne, associant informatique, droit et sociologie pour comprendre les risques pour la vie privée et les moyens de protection."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory",
+      "contribution": {
+        "en": "Co-organiser, with Sandrine Turgis, of the 2019 conference bringing together the project’s legal, technical and social perspectives.",
+        "fr": "Coorganisateur, avec Sandrine Turgis, du colloque de 2019 réunissant les approches juridiques, techniques et sociales du projet."
+      },
+      "sources": [
+        "https://radar.inria.fr/report/2018/diverse/uid141.html",
+        "https://profile.diverse-team.fr/"
+      ]
+    },
+    {
+      "id": "glose",
+      "name": "GLOSE · Inria–Safran",
+      "period": "2017–2021",
+      "url": "https://radar.inria.fr/report/2021/diverse/uid0.html",
+      "context": {
+        "en": "Industrial research on heterogeneous modelling and simulation for systems engineering, including the coordination of discrete and continuous models.",
+        "fr": "Recherche industrielle sur la modélisation et la simulation hétérogènes pour l’ingénierie des systèmes, notamment la coordination de modèles discrets et continus."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory"
+    },
+    {
+      "id": "fabernovel",
+      "name": "Fabernovel",
+      "period": "2018–2021",
+      "url": "https://radar.inria.fr/report/2021/diverse/uid0.html",
+      "context": {
+        "en": "University–industry collaboration on linked data and the programmable web, through a CIFRE doctoral project.",
+        "fr": "Collaboration entre université et entreprise sur les données liées et le web programmable, dans le cadre d’une thèse CIFRE."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory",
+      "contribution": {
+        "en": "Co-supervision of Antoine Cheron’s doctoral research on evolvable web APIs, with Olivier Barais.",
+        "fr": "Coencadrement, avec Olivier Barais, de la thèse d’Antoine Cheron sur l’évolution des API web."
+      }
+    },
+    {
+      "id": "infra-jvm",
+      "name": "ANR INFRA-JVM",
+      "period": "2012–2015",
+      "url": "https://radar.inria.fr/report/2013/triskell/uid123.html",
+      "context": {
+        "en": "Research on Java virtual machines for pervasive and embedded systems, with resource isolation, dynamic reconfiguration and multicore resource management.",
+        "fr": "Recherche sur les machines virtuelles Java pour les systèmes pervasifs et embarqués : isolation des ressources, reconfiguration dynamique et gestion des ressources sur architectures multicœurs."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory",
+      "contribution": {
+        "en": "Research on resource-aware managed runtimes with Olivier Barais and Inti Gonzalez Herrera.",
+        "fr": "Travaux sur les environnements d’exécution sensibles aux ressources, avec Olivier Barais et Inti Gonzalez Herrera."
+      }
+    },
+    {
+      "id": "relate",
+      "name": "FP7 RELATE",
+      "period": "2011–2015",
+      "url": "https://cordis.europa.eu/project/id/264840",
+      "context": {
+        "en": "A European doctoral training network on engineering and provisioning service-based cloud applications.",
+        "fr": "Réseau européen de formation doctorale sur l’ingénierie et la mise à disposition d’applications cloud fondées sur les services."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory"
+    },
+    {
+      "id": "diva",
+      "name": "FP7 DiVA",
+      "period": "2008–2011",
+      "url": "https://cordis.europa.eu/project/id/215412",
+      "context": {
+        "en": "Model-driven methods and tools for managing dynamic variability and adapting software systems at runtime.",
+        "fr": "Méthodes et outils dirigés par les modèles pour gérer la variabilité dynamique et adapter les systèmes logiciels à l’exécution."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory"
+    },
+    {
+      "id": "heads",
+      "name": "FP7 HEADS",
+      "period": "2013–2017",
+      "url": "https://cordis.europa.eu/project/id/611337",
+      "context": {
+        "en": "Model-driven engineering for services deployed across heterogeneous platforms, from connected devices to cloud infrastructure.",
+        "fr": "Ingénierie dirigée par les modèles pour des services déployés sur des plateformes hétérogènes, des objets connectés aux infrastructures cloud."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory"
+    },
+    {
+      "id": "diversify",
+      "name": "FP7 DIVERSIFY",
+      "period": "2013–2016",
+      "url": "https://cordis.europa.eu/project/id/600654",
+      "context": {
+        "en": "Ecology-inspired software diversity for the resilience and distributed adaptation of collective adaptive systems.",
+        "fr": "Diversité logicielle inspirée de l’écologie pour la résilience et l’adaptation distribuée des systèmes adaptatifs collectifs."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory"
+    },
+    {
+      "id": "nokia",
+      "name": "Nokia Bell Labs–Inria",
+      "period": "2017–2021",
+      "url": "https://radar.inria.fr/report/2022/diverse/index.html",
+      "context": {
+        "en": "Industrial collaboration on chaos engineering for more robust IoT and software-defined network services.",
+        "fr": "Collaboration industrielle sur l’ingénierie du chaos pour renforcer la robustesse des services de l’Internet des objets et des réseaux programmables."
+      },
+      "participation_source": "Owner-validated historical collaboration inventory",
+      "contribution": {
+        "en": "Research participant with Olivier Barais in the ADR Nokia collaboration.",
+        "fr": "Participant aux recherches de la collaboration ADR Nokia, avec Olivier Barais."
+      }
+    }
+  ]
+}

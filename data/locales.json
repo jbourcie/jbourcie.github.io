@@ -1,0 +1,42 @@
+{
+  "en": {
+    "language_name": "English",
+    "language": "Language",
+    "home": "Home",
+    "skip": "Skip to content",
+    "tagline": "Computer science · Research & education",
+    "main_nav": "Main navigation",
+    "contact": "Contact",
+    "affiliations": "Affiliations",
+    "back_top": "Back to top",
+    "on_this_page": "On this page",
+    "present": "present",
+    "cosupervision": "Co-supervision",
+    "main_project": "Main collaborative programme",
+    "complementary_phds": "Complementary doctoral research",
+    "official_programme": "Official programme website",
+    "project_period": "Project period",
+    "my_contribution": "My contribution",
+    "project_source": "Project website / institutional record"
+  },
+  "fr": {
+    "language_name": "Français",
+    "language": "Langue",
+    "home": "Accueil",
+    "skip": "Aller au contenu",
+    "tagline": "Informatique · Recherche et formation",
+    "main_nav": "Navigation principale",
+    "contact": "Contact",
+    "affiliations": "Établissements de rattachement",
+    "back_top": "Haut de page",
+    "on_this_page": "Dans cette page",
+    "present": "aujourd’hui",
+    "cosupervision": "Coencadrement",
+    "main_project": "Principal programme collaboratif",
+    "complementary_phds": "Recherches doctorales complémentaires",
+    "official_programme": "Site officiel du programme",
+    "project_period": "Période du projet",
+    "my_contribution": "Ma contribution",
+    "project_source": "Site du projet / fiche institutionnelle"
+  }
+}
