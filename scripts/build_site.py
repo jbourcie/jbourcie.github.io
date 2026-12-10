@@ -1,4 +1,4 @@
-"""Deterministic, dependency-free rendering of sixteen bilingual static pages."""
+"""Deterministic, dependency-free rendering of bilingual static pages."""
 import argparse
 import html
 import json
@@ -72,6 +72,7 @@ def projects(data, lang, ui):
 
 def render_site(bibliography=None):
     pages = load('pages.json')
+    main_pages = sorted((p for p in pages if 'nav_order' in p), key=lambda p: p['nav_order'])
     selected = load('selected-publications.json')
     bibliography = load('bibliography.json') if bibliography is None else bibliography
     selected_titles = {title_key(r['title']) for r in selected}
@@ -97,11 +98,13 @@ def render_site(bibliography=None):
         featured, historical = projects(project_data, lang, ui)
         for p in pages:
             metadata = p if lang == 'en' else p['fr']
-            content = (ROOT / 'templates/pages' / ((p['slug'] or 'home') + '.html')).read_text()
-            content = localize_html(content, lang, mapping)
+            template_name = (p['slug'] or 'home') + ('.' + lang if p.get('localized_template') else '') + '.html'
+            content = (ROOT / 'templates/pages' / template_name).read_text()
+            if not p.get('localized_template'):
+                content = localize_html(content, lang, mapping)
             # Keep editorial internal links within the selected language. Assets and
             # the separate Baskwave Studio project always keep their original URLs.
-            if lang == 'fr':
+            if lang == 'fr' and not p.get('localized_template'):
                 content = re.sub(r'href="(/(?:research|phd|publications|teaching|leadership|service|about)/[^\"]*)"', r'href="/fr\1"', content)
             slots = {
                 'HOME_PUBLICATIONS': render([selected[i] for i in [0, 1, 2, 3, 6, 8]], lang=lang),
@@ -112,6 +115,14 @@ def render_site(bibliography=None):
             }
             for key, value in slots.items():
                 content = content.replace('{{' + key + '}}', value)
+            links = []
+            if p['slug'] == 'research':
+                links = [('phd', 'Encadrement doctoral' if lang == 'fr' else 'PhD Supervision'), ('publications', 'Publications')]
+            elif p['slug'] == 'phd':
+                links = [('perspectives/training-researchers', 'Former des chercheurs, pas seulement produire de la recherche' if lang == 'fr' else 'Training Researchers, Not Just Producing Research')]
+            if links:
+                quick_links = '<div class="section-links">' + ''.join('<a href="' + route(slug, lang) + '">' + esc(label) + '</a>' for slug, label in links) + '</div>'
+                content = content.replace('</h1>', '</h1>' + quick_links, 1)
             headings = []
             def heading(match):
                 title = match[1]
@@ -121,10 +132,11 @@ def render_site(bibliography=None):
             content = re.sub(r'<h2>(.*?)</h2>', heading, content)
             if p['slug']:
                 toc = '<nav class="page-nav" aria-label="' + ui['on_this_page'] + '"><span>' + ui['on_this_page'] + '</span>' + ''.join(f'<a href="#{anchor}">{title}</a>' for anchor, title in headings) + '</nav>'
-                content = content.replace('</h1>', '</h1>' + toc, 1)
+                if headings and not p['slug'].startswith('perspectives/'):
+                    content = content.replace('</h1>', '</h1>' + toc, 1)
                 marker = '<div class="eyebrow">' + tr('Academic profile') + '</div>'
                 content = content.replace(marker, '<a class="breadcrumb" href="' + route(lang=lang) + '">' + ui['home'] + '</a><span class="eyebrow">' + tr('Academic profile') + '</span>')
-            nav = ''.join('<a href="' + route(item['slug'], lang) + '"' + (' aria-current="page"' if item['slug'] == p['slug'] else '') + '>' + esc((item if lang == 'en' else item['fr'])['label']) + '</a>' for item in pages)
+            nav = ''.join('<a href="' + route(item['slug'], lang) + '"' + (' aria-current="page"' if item['slug'] == p['slug'] else ' aria-current="location"' if item['slug'] == p.get('nav_parent') else '') + '>' + esc((item if lang == 'en' else item['fr'])['label']) + '</a>' for item in main_pages)
             language_nav = '<nav class="language-nav" aria-label="' + ui['language'] + '">' + ''.join('<a href="' + route(p['slug'], code) + '" lang="' + code + '" hreflang="' + code + '" aria-label="' + code.upper() + ' — ' + locales[code]['language_name'] + '"' + (' aria-current="true"' if code == lang else '') + '>' + code.upper() + '</a>' for code in LANGUAGES) + '</nav>'
             alternates = ''.join('<link rel="alternate" hreflang="' + code + '" href="' + CANONICAL.rstrip('/') + route(p['slug'], code) + '">\n' for code in LANGUAGES)
             alternates += '<link rel="alternate" hreflang="x-default" href="' + CANONICAL.rstrip('/') + route(p['slug']) + '">'

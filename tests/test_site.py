@@ -12,7 +12,10 @@ from scripts.localization import localize_html
 from scripts.refresh_bibliography import citation_id, title_key
 
 ROOT = Path(__file__).resolve().parents[1]
-SLUGS = ['', 'research', 'phd', 'publications', 'teaching', 'leadership', 'service', 'about']
+PAGES = json.loads((ROOT / 'data/pages.json').read_text())
+SLUGS = [p['slug'] for p in PAGES]
+NAV_SLUGS = [p['slug'] for p in sorted((p for p in PAGES if 'nav_order' in p), key=lambda p: p['nav_order'])]
+PARENTS = {p['slug']: p['nav_parent'] for p in PAGES if 'nav_parent' in p}
 PATHS = [route(slug, lang).strip('/') for lang in ['en', 'fr'] for slug in SLUGS]
 
 
@@ -52,7 +55,7 @@ class Page(HTMLParser):
                 self.language_links[a.get('hreflang')] = a.get('href')
             if self.in_main_nav:
                 self.nav_links.append(a.get('href'))
-                if a.get('aria-current') == 'page':
+                if a.get('aria-current') in ('page', 'location'):
                     self.current.append(a.get('href'))
         if tag == 'ol' and a.get('class') == 'bibliography':
             self.citation_groups.append([])
@@ -95,7 +98,7 @@ class SiteTests(unittest.TestCase):
         for asset in json.loads((ROOT / 'data/asset-sources.json').read_text()):
             self.assertEqual(hashlib.sha256((ROOT / asset['file']).read_bytes()).hexdigest(), asset['sha256'])
 
-    def test_sixteen_pages_and_links(self):
+    def test_all_pages_and_links(self):
         for path in PATHS:
             with self.subTest(path=path):
                 file = ROOT / path / 'index.html'
@@ -103,13 +106,14 @@ class SiteTests(unittest.TestCase):
                 url = '/' + (path + '/' if path else '')
                 lang = 'fr' if path.startswith('fr') else 'en'
                 self.assertEqual(p.canonical, 'https://jbourcie.github.io' + url)
-                self.assertEqual(p.current, [url])
+                slug = path.removeprefix('fr/').strip('/') if path != 'fr' else ''
+                self.assertEqual(p.current, [route(PARENTS.get(slug, slug), lang)])
                 self.assertEqual(p.h1, 1)
                 self.assertEqual(len(p.ids), len(set(p.ids)))
                 self.assertTrue(p.description)
                 self.assertEqual(p.lang, lang)
                 self.assertIn('/baskwave.studio/', p.links)
-                self.assertEqual(p.nav_links, [route(slug, lang) for slug in SLUGS])
+                self.assertEqual(p.nav_links, [route(slug, lang) for slug in NAV_SLUGS])
                 for link in p.links:
                     link_url = urlsplit(link)
                     if link.startswith('#'):
@@ -145,7 +149,7 @@ class SiteTests(unittest.TestCase):
     def test_sitemap(self):
         root = ET.parse(ROOT / 'sitemap.xml').getroot()
         entries = root.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url')
-        self.assertEqual(len(entries), 16)
+        self.assertEqual(len(entries), len(PATHS))
         urls = [e.find('{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text for e in entries]
         self.assertEqual(set(urls), {'https://jbourcie.github.io/' + (p + '/' if p else '') for p in PATHS})
         for e in entries:

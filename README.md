@@ -1,6 +1,6 @@
 # Johann Bourcier — academic website
 
-Sixteen static pages: eight English pages at the root and their complete French counterparts under `/fr/`. The site uses semantic HTML, local images, system fonts and CSS; visitors need no JavaScript or third-party requests. Canonical origin: https://jbourcie.github.io/.
+Twenty-two static pages: eleven English pages at the root and their complete French counterparts under `/fr/`. The site uses semantic HTML, local images, system fonts and CSS; visitors need no JavaScript or third-party requests. Canonical origin: https://jbourcie.github.io/.
 
 ## Edit and generate
 
@@ -8,7 +8,7 @@ Keep validated scientific and teaching prose in `templates/pages/`. Shared navig
 
 Structured sources:
 
-- `data/pages.json`: the eight page identities and their English/French navigation labels and SEO metadata.
+- `data/pages.json`: the page identities and main navigation grouping and their English/French navigation labels and SEO metadata.
 - `data/locales.json`: shared interface labels.
 - `data/translations.fr.json`: reviewed local translations of editorial text, doctoral topics and descriptions. French generation fails if a translation is missing; there is no silent English fallback.
 - `data/projects.json`: shared current/historical project records, bilingual descriptions, verified periods and official links.
@@ -27,7 +27,7 @@ python3 -m unittest discover -s tests -v
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000/. The same layout and page templates render both languages. The generator produces reciprocal language-switch links, canonical URLs, hreflang links (EN, FR and x-default), localized Open Graph metadata and the 16-URL sitemap from the same route inventory. Translation never runs in the visitor’s browser and uses no external service. GitHub Pages serves the committed HTML; `_config.yml` excludes authoring sources, tests and review artifacts from publication.
+Open http://localhost:8000/. The same layout and page templates render both languages. The generator produces reciprocal language-switch links, canonical URLs, hreflang links (EN, FR and x-default), localized Open Graph metadata and the 22-URL sitemap from the same route inventory. Translation never runs in the visitor’s browser and uses no external service. GitHub Pages serves the committed HTML; `_config.yml` excludes authoring sources, tests and review artifacts from publication.
 
 ## Bibliography
 
@@ -57,9 +57,9 @@ For an existing local Chrome installation:
 PLAYWRIGHT_CHROME_EXECUTABLE='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' npm run test:visual
 ```
 
-The test starts and stops its own loopback server on port 8765. It visits all sixteen pages at desktop (1440 × 1000), tablet (820 × 1180) and mobile (390 × 844) sizes, checks images, browser errors, overflow, navigation and WCAG A/AA rules with axe. Additional checks cover keyboard skip links, 320px width with 200% text and navigation and equivalent-page language switching without JavaScript. Every page is tested in both directions for EN/FR switching; metadata and a sample BibTeX download are checked as well. These automated checks supplement human visual and assistive-technology review.
+The test starts and stops its own loopback server on port 8765. It visits all twenty-two pages at desktop (1440 × 1000), tablet (820 × 1180) and mobile (390 × 844) sizes, checks images, browser errors, overflow, navigation and WCAG A/AA rules with axe. Additional checks cover keyboard skip links, 320px width with 200% text and navigation and equivalent-page language switching without JavaScript. Every page is tested in both directions for EN/FR switching; metadata and a sample BibTeX download are checked as well. These automated checks supplement human visual and assistive-technology review.
 
-Open `test-results/index.html` for the gallery of 48 full-page screenshots and `test-results/report.json` for results. The **Site checks** workflow uploads the same gallery as the `academic-site-visual-review` artifact. Representative EN/FR home, research and publications captures are in `docs/previews/`.
+Open `test-results/index.html` for the gallery of 66 full-page screenshots and `test-results/report.json` for results. The **Site checks** workflow uploads the same gallery as the `academic-site-visual-review` artifact. Representative EN/FR home, research and publications captures are in `docs/previews/`.
 
 ## Collaborative project evidence
 
@@ -68,3 +68,7 @@ EDT is the featured current programme. Official PC1 CATALYST / WP1 “Interface 
 ## Deployment safeguards
 
 Use PR #1 on `feat/academic-website` for this change. Do not merge before human validation. `app-ads.txt` must remain byte-for-byte identical (SHA-256 `92771cbe86a8a453d504ced661d38c415a9197d2eeea5969c9bf9da357ec3ead`). Preserve the `/baskwave.studio/` URL and never modify that separate repository. See `CONTENT_REVIEW.md` for the review record.
+
+## Perspectives
+
+Long-form essays use explicit `.en.html` and `.fr.html` templates under `templates/pages/perspectives/`; both are rendered through the shared generator, with reciprocal language links and canonical URLs. The six main navigation entries are configured by `nav_order`, with preserved secondary routes grouped using `nav_parent`.
