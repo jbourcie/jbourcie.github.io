@@ -1,4 +1,4 @@
-/** Test all sixteen bilingual static pages in three viewport sizes and save review captures. */
+/** Test all bilingual static pages in three viewport sizes and save review captures. */
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
@@ -14,6 +14,8 @@ await mkdir(output, { recursive: true });
 const server = spawn('python3', ['-m', 'http.server', '8765', '--bind', '127.0.0.1'], { cwd: root, stdio: 'ignore' });
 let browser;
 const report = [];
+const pages = JSON.parse(await readFile(path.join(root, 'data/pages.json'), 'utf8'));
+const navCount = pages.filter(p => 'nav_order' in p).length;
 try {
   const url = 'http://127.0.0.1:8765';
   let ready = false;
@@ -31,7 +33,7 @@ try {
     let errors = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('response', response => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
-    for (const lang of ['en', 'fr']) for (const slug of ['', 'research', 'phd', 'publications', 'teaching', 'leadership', 'service', 'about']) {
+    for (const lang of ['en', 'fr']) for (const {slug, nav_parent} of pages) {
       const prefix = lang === 'fr' ? '/fr' : '';
       const pagePath = `${prefix}/${slug ? slug + '/' : ''}`;
       const otherPath = `${lang === 'en' ? '/fr' : ''}/${slug ? slug + '/' : ''}`;
@@ -43,9 +45,9 @@ try {
       assert.equal(await page.locator('link[rel="alternate"][hreflang="fr"]').getAttribute('href'), `https://jbourcie.github.io/fr/${slug ? slug + '/' : ''}`);
       assert(await page.locator('meta[name="description"]').getAttribute('content'));
       assert.equal(await page.locator('h1').count(), 1);
-      assert.equal(await page.locator('.main-nav a').count(), 8);
-      assert.equal(await page.locator('.main-nav [aria-current="page"]').count(), 1);
-      assert.equal(await page.locator('.main-nav [aria-current="page"]').getAttribute('href'), pagePath);
+      assert.equal(await page.locator('.main-nav a').count(), navCount);
+      assert.equal(await page.locator('.main-nav [aria-current]').count(), 1);
+      assert.equal(await page.locator('.main-nav [aria-current]').getAttribute('href'), nav_parent ? `${prefix}/${nav_parent}/` : pagePath);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
       // Scroll once to load the footer logos before checking their decoded state.
       await page.locator('footer').scrollIntoViewIfNeeded();
@@ -69,7 +71,7 @@ try {
         assert.match(await readFile(citationPath, 'utf8'), /Users Pay Twice/);
       }
       await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); });
-      const screenshot = `${device}-${lang}-${slug || 'home'}.png`;
+      const screenshot = `${device}-${lang}-${slug.replaceAll('/', '-') || 'home'}.png`;
       await page.screenshot({ path: path.join(output, screenshot), fullPage: true });
       assert.deepEqual(errors, [], 'Browser errors');
       assert.equal(await page.locator('html').getAttribute('lang'), lang);
@@ -97,7 +99,7 @@ try {
   for (const lang of ['en', 'fr']) {
     const prefix = lang === 'fr' ? '/fr' : '';
     await smallPage.goto(`${url}${prefix}/`);
-    assert.equal(await smallPage.locator('.main-nav a').count(), 8);
+    assert.equal(await smallPage.locator('.main-nav a').count(), navCount);
     await smallPage.locator(`.main-nav a[href="${prefix}/about/"]`).click();
     assert.equal(new URL(smallPage.url()).pathname, `${prefix}/about/`);
     await smallPage.locator(`.language-nav a[hreflang="${lang === 'en' ? 'fr' : 'en'}"]`).click();
@@ -106,8 +108,8 @@ try {
     assert.equal(await smallPage.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, '320px / 200% text');
   }
   await small.close();
-  await writeFile(path.join(output, 'report.json'), JSON.stringify({ browser: await browser.version(), results: report, extraChecks: ['Navigation by clicks', 'In-page anchors', 'Keyboard skip link', '320px width and 200% text', 'Language switching on all 16 pages', 'Navigation and language switching without JavaScript'] }, null, 2) + '\n');
-  await writeFile(path.join(output, 'index.html'), '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Academic site — visual review</title><style>body{font:16px/1.6 system-ui;margin:32px;color:#142d45}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}figure{margin:0;border:1px solid #dce5e8;padding:16px}img{width:100%;height:300px;object-fit:cover;object-position:top}a{color:#126970}</style><h1>Academic site — visual review</h1><p>Sixteen bilingual pages, three viewports. Open an image to inspect the full page. <a href="report.json">Test report</a>.</p><main>' + report.map(r => `<figure><a href="${r.screenshot}"><img loading="lazy" src="${r.screenshot}" alt="${r.device} ${r.lang} capture: ${r.page}"></a><figcaption>${r.device} · ${r.lang.toUpperCase()} · ${r.page} · ${r.viewport.width} × ${r.viewport.height}</figcaption></figure>`).join('') + '</main></html>');
+  await writeFile(path.join(output, 'report.json'), JSON.stringify({ browser: await browser.version(), results: report, extraChecks: ['Navigation by clicks', 'In-page anchors', 'Keyboard skip link', '320px width and 200% text', 'Language switching on all pages', 'Navigation and language switching without JavaScript'] }, null, 2) + '\n');
+  await writeFile(path.join(output, 'index.html'), '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Academic site — visual review</title><style>body{font:16px/1.6 system-ui;margin:32px;color:#142d45}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}figure{margin:0;border:1px solid #dce5e8;padding:16px}img{width:100%;height:300px;object-fit:cover;object-position:top}a{color:#126970}</style><h1>Academic site — visual review</h1><p>All bilingual pages, three viewports. Open an image to inspect the full page. <a href="report.json">Test report</a>.</p><main>' + report.map(r => `<figure><a href="${r.screenshot}"><img loading="lazy" src="${r.screenshot}" alt="${r.device} ${r.lang} capture: ${r.page}"></a><figcaption>${r.device} · ${r.lang.toUpperCase()} · ${r.page} · ${r.viewport.width} × ${r.viewport.height}</figcaption></figure>`).join('') + '</main></html>');
   console.log(`Saved ${report.length} captures and report.json in test-results/`);
 } finally {
   await browser?.close();

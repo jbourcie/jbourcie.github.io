@@ -8,7 +8,8 @@
       "label": "Accueil",
       "title": "Professeur des universités en informatique | Johann Bourcier",
       "description": "Johann Bourcier, professeur des universités en informatique à l’UPPA, chercheur au LIUPPA et directeur d’ISA NUM."
-    }
+    },
+    "nav_order": 0
   },
   {
     "slug": "research",
@@ -19,7 +20,8 @@
       "label": "Recherche",
       "title": "Recherche | Johann Bourcier",
       "description": "Systèmes logiciels adaptatifs, jumeaux numériques, génie logiciel durable et projets de recherche collaboratifs."
-    }
+    },
+    "nav_order": 1
   },
   {
     "slug": "phd",
@@ -30,7 +32,8 @@
       "label": "Doctorat",
       "title": "Encadrement doctoral | Johann Bourcier",
       "description": "Thèses en cours, thèses soutenues et partenariats doctoraux internationaux."
-    }
+    },
+    "nav_parent": "research"
   },
   {
     "slug": "publications",
@@ -41,7 +44,8 @@
       "label": "Publications",
       "title": "Publications | Johann Bourcier",
       "description": "Publications scientifiques sélectionnées et bibliographie issue de HAL et d’ORCID."
-    }
+    },
+    "nav_parent": "research"
   },
   {
     "slug": "teaching",
@@ -52,7 +56,8 @@
       "label": "Enseignement",
       "title": "Enseignement et formation d’ingénieurs | Johann Bourcier",
       "description": "Formation des ingénieurs, DevOps, pédagogie par projets et évolution continue des enseignements."
-    }
+    },
+    "nav_order": 2
   },
   {
     "slug": "leadership",
@@ -63,7 +68,8 @@
       "label": "Responsabilités",
       "title": "Responsabilités universitaires | Johann Bourcier",
       "description": "Développement d’ISA NUM, accréditation, animation scientifique et responsabilités institutionnelles."
-    }
+    },
+    "nav_parent": "academic-life"
   },
   {
     "slug": "service",
@@ -74,7 +80,47 @@
       "label": "Communauté et médiation",
       "title": "Communauté scientifique et médiation | Johann Bourcier",
       "description": "Évaluation scientifique, conférences, jurys de thèse, recrutement et médiation scientifique."
-    }
+    },
+    "nav_parent": "academic-life"
+  },
+  {
+    "slug": "academic-life",
+    "label": "Academic Life",
+    "title": "Academic Life | Johann Bourcier",
+    "description": "Academic leadership, research community and outreach.",
+    "fr": {
+      "label": "Vie académique",
+      "title": "Vie académique | Johann Bourcier",
+      "description": "Responsabilités universitaires, animation scientifique et médiation."
+    },
+    "localized_template": true,
+    "nav_order": 3
+  },
+  {
+    "slug": "perspectives",
+    "label": "Perspectives",
+    "title": "Perspectives | Johann Bourcier",
+    "description": "Personal reflections on research, education, academic life and their ongoing transformations.",
+    "fr": {
+      "label": "Perspectives",
+      "title": "Perspectives | Johann Bourcier",
+      "description": "Réflexions personnelles sur la recherche, la formation, la vie académique et leurs transformations."
+    },
+    "localized_template": true,
+    "nav_order": 4
+  },
+  {
+    "slug": "perspectives/training-researchers",
+    "label": "Training Researchers, Not Just Producing Research",
+    "title": "Training Researchers, Not Just Producing Research | Johann Bourcier",
+    "description": "Personal reflections on doctoral education, research integrity, and artificial intelligence.",
+    "fr": {
+      "label": "Former des chercheurs, pas seulement produire de la recherche",
+      "title": "Former des chercheurs, pas seulement produire de la recherche | Johann Bourcier",
+      "description": "Réflexions personnelles sur la formation doctorale, l'intégrité scientifique et l'intelligence artificielle."
+    },
+    "localized_template": true,
+    "nav_parent": "perspectives"
   },
   {
     "slug": "about",
@@ -85,6 +131,7 @@
       "label": "Parcours et CV",
       "title": "Parcours et CV | Johann Bourcier",
       "description": "Parcours universitaire, centres d’intérêt et contact professionnel."
-    }
+    },
+    "nav_order": 5
   }
 ]
